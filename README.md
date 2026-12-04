@@ -58,3 +58,7 @@ On California housing, a 25 km spatial correction trained on cross-fitted residu
 .venv/bin/python -m geofm.bench_real --group tabicl --rate --datasets tokyo --out results/p5-real-tabicl-rate   # counts as rates
 .venv/bin/python -m geofm.compare
 ```
+
+## License
+
+The code is under the [MIT License](LICENSE). The datasets and the pretrained model weights keep their own licenses; see `docs/datasets.md` and the weights note above.
