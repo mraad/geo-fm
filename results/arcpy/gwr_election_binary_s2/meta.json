@@ -1,0 +1,61 @@
+{
+ "arcgis": "3.8.1",
+ "features": [
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5",
+  "X6",
+  "X7"
+ ],
+ "binary": true,
+ "neighbors": [
+  270,
+  282,
+  251,
+  253,
+  253
+ ],
+ "min_neighbors": [
+  240,
+  240,
+  240,
+  240,
+  240
+ ],
+ "n_nearest_local_model": [
+  1,
+  0,
+  0,
+  0,
+  0
+ ],
+ "prediction_field": "PROB_1",
+ "last_fields": [
+  "OBJECTID",
+  "Shape",
+  "SOURCE_ID",
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5",
+  "X6",
+  "X7",
+  "PROB_1",
+  "PREDICTED",
+  "INTRCPT",
+  "C_X1",
+  "C_X2",
+  "C_X3",
+  "C_X4",
+  "C_X5",
+  "C_X6",
+  "C_X7",
+  "NUM_NEIGHS"
+ ],
+ "messages": [
+  "Start Time: Thursday, December 3, 2026 3:14:29 AM\n\n-- Golden Search Results ---\nNumber of Neighbors      AICc\n240                 1131.1251\n1000                1174.8371\n530                 1092.5762\n710                 1123.9559\n419                 1078.2382\n351                 1072.2109\n309                 1068.1239\n282                 1064.9239\n266                 1063.9804\n256                 1063.0297\n250                 1062.1823\n246                 1132.0548\n252                 1060.3218\n254                 1062.1809\n251                 1062.3992\n253                 1061.9951\n----------------------------\n\nWARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.\n\n----- Analysis Details ----\nNumber of Features      2347\nDependent Variable    TARGET\nExplanatory Variables     X1\n                          X2\n                          X3\n                          X4\n                          X5\n                          X6\n                          X7\nNumber of Neighbors      253\n---------------------------\n\n---------------------------------- Model Diagnostics ----------------------------------\nDeviance explained by the global model (non-spatial)                              0.1828\nDeviance explained by the local model                                             0.6274\nDeviance explained by the local model vs global model                             0.5441\nAICc                                                                           1061.9951\nSigma-Squared                                          6554602220825318316201476096.0000\nSigma-Squared MLE                                     88412839771852862665636446208.0000\nEffective Degrees of Freedom                                                  31657.8990\nAdjusted Critical Value of Pseudo-t Statistics                                    3.0078\n---------------------------------------------------------------------------------------\n\nSucceeded at Thursday, December 3, 2026 3:15:13 AM (Elapsed Time: 44.52 seconds)"
+ ]
+}

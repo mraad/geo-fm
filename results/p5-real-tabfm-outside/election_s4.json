@@ -1,0 +1,24 @@
+{
+ "dataset": "election",
+ "task": "binary",
+ "seed": 4,
+ "n": 2921,
+ "p": 7,
+ "oos": {
+  "tabfm_outside_xy": {
+   "log_loss": 0.17894441992410723,
+   "accuracy": 0.9209174940089011,
+   "macro_f1": 0.8386089414938847,
+   "brier": 0.05542244032367477
+  }
+ },
+ "k_gwr": [],
+ "gwr_min_neighbors": [],
+ "fold_seconds": {
+  "0": 4.6,
+  "1": 4.6,
+  "2": 4.6,
+  "3": 4.6,
+  "4": 4.6
+ }
+}

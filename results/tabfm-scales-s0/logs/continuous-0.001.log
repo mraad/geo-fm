@@ -1,0 +1,7 @@
+task=continuous lr=0.001 scales=4096 identity=exact resume=0
+step=1 validation=0.511706 best=0.511706 elapsed_s=2.5 peak_MiB=876
+step=100 validation=0.511770 best=0.511706 elapsed_s=12.0 peak_MiB=876
+step=200 validation=0.511752 best=0.511706 elapsed_s=21.4 peak_MiB=876
+step=300 validation=0.511660 best=0.511660 elapsed_s=30.8 peak_MiB=876
+step=400 validation=0.511499 best=0.511499 elapsed_s=40.1 peak_MiB=876
+step=500 validation=0.511467 best=0.511467 elapsed_s=49.5 peak_MiB=876

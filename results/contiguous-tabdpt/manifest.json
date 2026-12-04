@@ -1,0 +1,54 @@
+{
+  "california_continuous": {
+    "source_sha256": "8cb660d9e38e21a2f475cfabae7ad76004a7b1559cb3811ae51e3fb44ac169f0",
+    "case_sha256": "94beff6f4ca2c547381189ca1a64df074f1f13b7cf70195e9c84981b348410b0",
+    "centered_northing_cutoffs_km": [
+      -178.01240623179132,
+      187.5625220848405
+    ],
+    "rows": {
+      "0": 3334,
+      "1": 3333,
+      "2": 3333
+    }
+  },
+  "chicago_binary": {
+    "source_sha256": "af9fba350525a9beb874ea2c0ba958402c695b695f641ffb28327d4027eb1200",
+    "case_sha256": "abea2caab35badeb470f17590d8ed0e5dd736039f4d950f0244fd9ccd6724ce2",
+    "centered_northing_cutoffs_km": [
+      -1.6280510248318314,
+      4.83668489014078
+    ],
+    "rows": {
+      "0": 3076,
+      "1": 3075,
+      "2": 3075
+    }
+  },
+  "ecuador_binary": {
+    "source_sha256": "2050a81fb843c71b10f58ab9c6c7509bc3f091eed56a00a571bfaef6c742634c",
+    "case_sha256": "5b40746d3ab983a0b63675c41100ab055feb5d016a597fa1109ec1f36670742b",
+    "centered_northing_cutoffs_km": [
+      -0.5046205059923231,
+      0.6053794940076769
+    ],
+    "rows": {
+      "0": 251,
+      "1": 252,
+      "2": 248
+    }
+  },
+  "meuse_continuous": {
+    "source_sha256": "8f8cecaadb07127d4f16d851ee5f044513681cccaf5d7d2287241b5eaaa26c4b",
+    "case_sha256": "51b3de0575538c5a0b77b927f69b4ed2e93acfc9d8e938bdeccc6265828443ff",
+    "centered_northing_cutoffs_km": [
+      -0.6946021505376364,
+      0.5713978494623636
+    ],
+    "rows": {
+      "0": 52,
+      "1": 51,
+      "2": 52
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+ "arcgis": "3.8.1",
+ "features": [
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5"
+ ],
+ "binary": false,
+ "neighbors": [
+  85,
+  111,
+  77,
+  137,
+  92
+ ],
+ "prediction_field": "PREDICTED",
+ "last_fields": [
+  "OBJECTID",
+  "Shape",
+  "SOURCE_ID",
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5",
+  "RAW_PRED",
+  "PREDICTED",
+  "INTRCPT",
+  "C_X1",
+  "C_X2",
+  "C_X3",
+  "C_X4",
+  "C_X5",
+  "NUM_NEIGHS"
+ ],
+ "messages": [
+  "Start Time: Wednesday, December 2, 2026 8:17:00 PM\n\n-- Golden Search Results --\nNumber of Neighbors     AICc\n30                  408.1414\n212                 343.7934\n100                 331.7397\n142                 338.2709\n73                  332.1390\n116                 334.7227\n89                  330.2536\n83                  330.7177\n93                  330.1952\n96                  330.4495\n92                  330.4838\n---------------------------\n\nWARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.\n\n----- Analysis Details ----\nNumber of Features       212\nDependent Variable    TARGET\nExplanatory Variables     X1\n                          X2\n                          X3\n                          X4\n                          X5\nNumber of Neighbors       92\n---------------------------\n\n---------------------- Model Diagnostics -----------------------\nDeviance explained by the global model (non-spatial)       0.9923\nDeviance explained by the local model                      0.9938\nDeviance explained by the local model vs global model      0.1965\nAICc                                                     330.4838\nSigma-Squared                                         101279.3519\nSigma-Squared MLE                                      91721.1218\nEffective Degrees of Freedom                             191.9925\nAdjusted Critical Value of Pseudo-t Statistics             2.5506\n----------------------------------------------------------------\n\nSucceeded at Wednesday, December 2, 2026 8:17:03 PM (Elapsed Time: 3.04 seconds)"
+ ]
+}

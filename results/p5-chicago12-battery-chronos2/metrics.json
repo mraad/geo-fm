@@ -1,0 +1,492 @@
+{
+  "args": {
+    "out": "results/p5-chicago12-battery-chronos2",
+    "origins": "12",
+    "crime": "battery",
+    "h": "6",
+    "window": "36",
+    "distance": "3.0",
+    "samples": "100",
+    "lam": "0.5",
+    "device": "cuda",
+    "direct": "False",
+    "k": "150",
+    "forecaster": "chronos2",
+    "model": "tabfm"
+  },
+  "locations": 276,
+  "mean": {
+    "persistence": {
+      "accuracy": 0.49003623188405804,
+      "macro_f1": 0.3355033804502743
+    },
+    "seasonal_naive": {
+      "accuracy": 0.7282608695652174,
+      "macro_f1": 0.511060619295439
+    },
+    "timesfm": {
+      "accuracy": 0.7185990338164251,
+      "macro_f1": 0.49121139938147224,
+      "brier_hot": 0.07893674516908213,
+      "brier_cold": 0.07359205917874397
+    },
+    "timesfm_lag_cov": {
+      "accuracy": 0.7593599033816424,
+      "macro_f1": 0.5190196342855968,
+      "brier_hot": 0.06171222826086958,
+      "brier_cold": 0.06412146739130435
+    },
+    "timesfm_blend": {
+      "accuracy": 0.7113526570048311,
+      "macro_f1": 0.4816029616069692,
+      "brier_hot": 0.07814142512077295,
+      "brier_cold": 0.07792780797101449
+    }
+  },
+  "runs": [
+    {
+      "last_month": "2024-12",
+      "scores": {
+        "persistence": {
+          "accuracy": 0.40942028985507245,
+          "macro_f1": 0.3305265603746487
+        },
+        "seasonal_naive": {
+          "accuracy": 0.8768115942028986,
+          "macro_f1": 0.6479017813870098
+        },
+        "timesfm": {
+          "accuracy": 0.8405797101449275,
+          "macro_f1": 0.5627278555870873,
+          "brier_hot": 0.042771014492753626,
+          "brier_cold": 0.0321909420289855
+        },
+        "timesfm_lag_cov": {
+          "accuracy": 0.855072463768116,
+          "macro_f1": 0.5690205466335212,
+          "brier_hot": 0.04483949275362318,
+          "brier_cold": 0.026902898550724638
+        },
+        "timesfm_blend": {
+          "accuracy": 0.8442028985507246,
+          "macro_f1": 0.573653509247577,
+          "brier_hot": 0.051999275362318846,
+          "brier_cold": 0.03054782608695652
+        }
+      },
+      "mae": {
+        "timesfm_mae": 3.3948134702657335,
+        "timesfm_lag_cov_mae": 3.3242545953798803,
+        "timesfm_blend_mae": 3.726005971114113
+      }
+    },
+    {
+      "last_month": "2024-06",
+      "scores": {
+        "persistence": {
+          "accuracy": 0.5036231884057971,
+          "macro_f1": 0.30343400845402935
+        },
+        "seasonal_naive": {
+          "accuracy": 0.717391304347826,
+          "macro_f1": 0.42615239127526483
+        },
+        "timesfm": {
+          "accuracy": 0.5905797101449275,
+          "macro_f1": 0.36861572471816667,
+          "brier_hot": 0.2079326086956522,
+          "brier_cold": 0.0757539855072464
+        },
+        "timesfm_lag_cov": {
+          "accuracy": 0.6956521739130435,
+          "macro_f1": 0.4403648042818891,
+          "brier_hot": 0.14390326086956523,
+          "brier_cold": 0.04851775362318841
+        },
+        "timesfm_blend": {
+          "accuracy": 0.5942028985507246,
+          "macro_f1": 0.3745423240218543,
+          "brier_hot": 0.1998746376811594,
+          "brier_cold": 0.07664420289855073
+        }
+      },
+      "mae": {
+        "timesfm_mae": 3.5218416293250656,
+        "timesfm_lag_cov_mae": 3.3980574733948847,
+        "timesfm_blend_mae": 3.917585810117597
+      }
+    },
+    {
+      "last_month": "2023-12",
+      "scores": {
+        "persistence": {
+          "accuracy": 0.6811594202898551,
+          "macro_f1": 0.45798979321314953
+        },
+        "seasonal_naive": {
+          "accuracy": 0.6376811594202898,
+          "macro_f1": 0.3656245820426811
+        },
+        "timesfm": {
+          "accuracy": 0.7536231884057971,
+          "macro_f1": 0.46582377962924404,
+          "brier_hot": 0.09405760869565216,
+          "brier_cold": 0.04541521739130435
+        },
+        "timesfm_lag_cov": {
+          "accuracy": 0.7427536231884058,
+          "macro_f1": 0.44561667068934513,
+          "brier_hot": 0.10116376811594203,
+          "brier_cold": 0.05487246376811594
+        },
+        "timesfm_blend": {
+          "accuracy": 0.7717391304347826,
+          "macro_f1": 0.4729784034872725,
+          "brier_hot": 0.10135797101449276,
+          "brier_cold": 0.045587318840579705
+        }
+      },
+      "mae": {
+        "timesfm_mae": 3.563172994209071,
+        "timesfm_lag_cov_mae": 3.5061000577727524,
+        "timesfm_blend_mae": 3.987040785139902
+      }
+    },
+    {
+      "last_month": "2023-06",
+      "scores": {
+        "persistence": {
+          "accuracy": 0.4311594202898551,
+          "macro_f1": 0.31674496089949616
+        },
+        "seasonal_naive": {
+          "accuracy": 0.782608695652174,
+          "macro_f1": 0.5715957761010981
+        },
+        "timesfm": {
+          "accuracy": 0.7463768115942029,
+          "macro_f1": 0.4619558264525353,
+          "brier_hot": 0.0950695652173913,
+          "brier_cold": 0.053773550724637686
+        },
+        "timesfm_lag_cov": {
+          "accuracy": 0.7355072463768116,
+          "macro_f1": 0.4121564122324286,
+          "brier_hot": 0.08078478260869565,
+          "brier_cold": 0.04406847826086956
+        },
+        "timesfm_blend": {
+          "accuracy": 0.7391304347826086,
+          "macro_f1": 0.43635716940064767,
+          "brier_hot": 0.08706086956521739,
+          "brier_cold": 0.05453804347826086
+        }
+      },
+      "mae": {
+        "timesfm_mae": 3.3204473994039074,
+        "timesfm_lag_cov_mae": 3.3097932585090373,
+        "timesfm_blend_mae": 3.6156393337410755
+      }
+    },
+    {
+      "last_month": "2022-12",
+      "scores": {
+        "persistence": {
+          "accuracy": 0.37318840579710144,
+          "macro_f1": 0.22310196593125117
+        },
+        "seasonal_naive": {
+          "accuracy": 0.8514492753623188,
+          "macro_f1": 0.6101931451739994
+        },
+        "timesfm": {
+          "accuracy": 0.7898550724637681,
+          "macro_f1": 0.5949219739276663,
+          "brier_hot": 0.04990652173913044,
+          "brier_cold": 0.04655
+        },
+        "timesfm_lag_cov": {
+          "accuracy": 0.8804347826086957,
+          "macro_f1": 0.7108191797246611,
+          "brier_hot": 0.01696413043478261,
+          "brier_cold": 0.04155217391304347
+        },
+        "timesfm_blend": {
+          "accuracy": 0.8152173913043478,
+          "macro_f1": 0.6586516550483585,
+          "brier_hot": 0.040867028985507245,
+          "brier_cold": 0.05758188405797102
+        }
+      },
+      "mae": {
+        "timesfm_mae": 3.2053516821927626,
+        "timesfm_lag_cov_mae": 3.1508665503119873,
+        "timesfm_blend_mae": 3.450129142175904
+      }
+    },
+    {
+      "last_month": "2022-06",
+      "scores": {
+        "persistence": {
+          "accuracy": 0.35507246376811596,
+          "macro_f1": 0.27579255034297323
+        },
+        "seasonal_naive": {
+          "accuracy": 0.7101449275362319,
+          "macro_f1": 0.4768747361137565
+        },
+        "timesfm": {
+          "accuracy": 0.717391304347826,
+          "macro_f1": 0.4623482568022494,
+          "brier_hot": 0.09604927536231883,
+          "brier_cold": 0.07434311594202898
+        },
+        "timesfm_lag_cov": {
+          "accuracy": 0.7463768115942029,
+          "macro_f1": 0.5035438805741765,
+          "brier_hot": 0.09553695652173913,
+          "brier_cold": 0.05394855072463768
+        },
+        "timesfm_blend": {
+          "accuracy": 0.7355072463768116,
+          "macro_f1": 0.4686253196951865,
+          "brier_hot": 0.09470615942028986,
+          "brier_cold": 0.07274601449275363
+        }
+      },
+      "mae": {
+        "timesfm_mae": 3.32697321787823,
+        "timesfm_lag_cov_mae": 3.231592334342847,
+        "timesfm_blend_mae": 3.609431346176178
+      }
+    },
+    {
+      "last_month": "2021-12",
+      "scores": {
+        "persistence": {
+          "accuracy": 0.5036231884057971,
+          "macro_f1": 0.3140384037127734
+        },
+        "seasonal_naive": {
+          "accuracy": 0.7028985507246377,
+          "macro_f1": 0.5300236465532517
+        },
+        "timesfm": {
+          "accuracy": 0.6630434782608695,
+          "macro_f1": 0.5325389290144833,
+          "brier_hot": 0.0791605072463768,
+          "brier_cold": 0.09227753623188405
+        },
+        "timesfm_lag_cov": {
+          "accuracy": 0.7681159420289855,
+          "macro_f1": 0.5775766936812057,
+          "brier_hot": 0.020847463768115942,
+          "brier_cold": 0.0613626811594203
+        },
+        "timesfm_blend": {
+          "accuracy": 0.6304347826086957,
+          "macro_f1": 0.48684737861675054,
+          "brier_hot": 0.07110398550724638,
+          "brier_cold": 0.11090942028985507
+        }
+      },
+      "mae": {
+        "timesfm_mae": 3.4373856239785776,
+        "timesfm_lag_cov_mae": 3.366364862230762,
+        "timesfm_blend_mae": 3.609252394233107
+      }
+    },
+    {
+      "last_month": "2021-06",
+      "scores": {
+        "persistence": {
+          "accuracy": 0.4166666666666667,
+          "macro_f1": 0.35005301206839995
+        },
+        "seasonal_naive": {
+          "accuracy": 0.7608695652173914,
+          "macro_f1": 0.6188818514631532
+        },
+        "timesfm": {
+          "accuracy": 0.7753623188405797,
+          "macro_f1": 0.5561976435697663,
+          "brier_hot": 0.041136231884057975,
+          "brier_cold": 0.05094166666666667
+        },
+        "timesfm_lag_cov": {
+          "accuracy": 0.8007246376811594,
+          "macro_f1": 0.5853326237322353,
+          "brier_hot": 0.046980434782608695,
+          "brier_cold": 0.06107826086956522
+        },
+        "timesfm_blend": {
+          "accuracy": 0.7681159420289855,
+          "macro_f1": 0.5782598707927872,
+          "brier_hot": 0.04573007246376812,
+          "brier_cold": 0.05122536231884058
+        }
+      },
+      "mae": {
+        "timesfm_mae": 3.280608773898162,
+        "timesfm_lag_cov_mae": 3.124341343139414,
+        "timesfm_blend_mae": 3.542146141493917
+      }
+    },
+    {
+      "last_month": "2020-12",
+      "scores": {
+        "persistence": {
+          "accuracy": 0.5362318840579711,
+          "macro_f1": 0.34843771233923193
+        },
+        "seasonal_naive": {
+          "accuracy": 0.4855072463768116,
+          "macro_f1": 0.30391873519063234
+        },
+        "timesfm": {
+          "accuracy": 0.5507246376811594,
+          "macro_f1": 0.3713188797820278,
+          "brier_hot": 0.09944601449275361,
+          "brier_cold": 0.17853079710144928
+        },
+        "timesfm_lag_cov": {
+          "accuracy": 0.6231884057971014,
+          "macro_f1": 0.41155126048039176,
+          "brier_hot": 0.070156884057971,
+          "brier_cold": 0.14778514492753622
+        },
+        "timesfm_blend": {
+          "accuracy": 0.5289855072463768,
+          "macro_f1": 0.34447120795642155,
+          "brier_hot": 0.09918695652173913,
+          "brier_cold": 0.18553333333333333
+        }
+      },
+      "mae": {
+        "timesfm_mae": 3.6451433906384203,
+        "timesfm_lag_cov_mae": 3.5765240484691914,
+        "timesfm_blend_mae": 3.949294503713791
+      }
+    },
+    {
+      "last_month": "2020-06",
+      "scores": {
+        "persistence": {
+          "accuracy": 0.5108695652173914,
+          "macro_f1": 0.4028608995668635
+        },
+        "seasonal_naive": {
+          "accuracy": 0.5289855072463768,
+          "macro_f1": 0.44445208323950053
+        },
+        "timesfm": {
+          "accuracy": 0.5833333333333334,
+          "macro_f1": 0.4895131988281637,
+          "brier_hot": 0.04163478260869565,
+          "brier_cold": 0.11883731884057971
+        },
+        "timesfm_lag_cov": {
+          "accuracy": 0.5434782608695652,
+          "macro_f1": 0.4485301027618559,
+          "brier_hot": 0.06318478260869566,
+          "brier_cold": 0.14422681159420292
+        },
+        "timesfm_blend": {
+          "accuracy": 0.5579710144927537,
+          "macro_f1": 0.45470475066699256,
+          "brier_hot": 0.050106159420289856,
+          "brier_cold": 0.1222264492753623
+        }
+      },
+      "mae": {
+        "timesfm_mae": 3.8536021747957614,
+        "timesfm_lag_cov_mae": 3.874012263987359,
+        "timesfm_blend_mae": 4.189579274975713
+      }
+    },
+    {
+      "last_month": "2019-12",
+      "scores": {
+        "persistence": {
+          "accuracy": 0.5942028985507246,
+          "macro_f1": 0.3767632565092417
+        },
+        "seasonal_naive": {
+          "accuracy": 0.8115942028985508,
+          "macro_f1": 0.6063787343995602
+        },
+        "timesfm": {
+          "accuracy": 0.7644927536231884,
+          "macro_f1": 0.5822230274394185,
+          "brier_hot": 0.05372427536231884,
+          "brier_cold": 0.08698442028985508
+        },
+        "timesfm_lag_cov": {
+          "accuracy": 0.8115942028985508,
+          "macro_f1": 0.5920207575649783,
+          "brier_hot": 0.03288840579710145,
+          "brier_cold": 0.07016195652173912
+        },
+        "timesfm_blend": {
+          "accuracy": 0.7318840579710145,
+          "macro_f1": 0.5084089538254806,
+          "brier_hot": 0.05818804347826086,
+          "brier_cold": 0.09611376811594204
+        }
+      },
+      "mae": {
+        "timesfm_mae": 3.5074323415071906,
+        "timesfm_lag_cov_mae": 3.445630454104464,
+        "timesfm_blend_mae": 4.011806131694186
+      }
+    },
+    {
+      "last_month": "2019-06",
+      "scores": {
+        "persistence": {
+          "accuracy": 0.5652173913043478,
+          "macro_f1": 0.326297441991233
+        },
+        "seasonal_naive": {
+          "accuracy": 0.8731884057971014,
+          "macro_f1": 0.5307299686053608
+        },
+        "timesfm": {
+          "accuracy": 0.8478260869565217,
+          "macro_f1": 0.4463516968268585,
+          "brier_hot": 0.04635253623188406,
+          "brier_cold": 0.027506159420289857
+        },
+        "timesfm_lag_cov": {
+          "accuracy": 0.9094202898550725,
+          "macro_f1": 0.5317026790704725,
+          "brier_hot": 0.023296376811594202,
+          "brier_cold": 0.014980434782608696
+        },
+        "timesfm_blend": {
+          "accuracy": 0.8188405797101449,
+          "macro_f1": 0.4217349965243014,
+          "brier_hot": 0.037515942028985505,
+          "brier_cold": 0.03148007246376811
+        }
+      },
+      "mae": {
+        "timesfm_mae": 3.5911000814557146,
+        "timesfm_lag_cov_mae": 3.4814280244043965,
+        "timesfm_blend_mae": 3.967362259313203
+      }
+    }
+  ],
+  "sources": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bench.py": "1a64296a8fd093f66fc511802439691aa46aaf21d8197ebcd1fc6039fb4deaa0",
+    "bench_ehsa.py": "96c491ef2d4e12f161ea4039f5629d085a48318d5857a36c48aa3ea161eeff86",
+    "bench_real.py": "98c5d7d67e29551366ff1e32aa9bee1ea17138e234e2435c2fbf305b4799f803",
+    "bench_wells.py": "094e8bb5b1dc02c52954d138c4e148c1677df31c76658af44b924101ce9c4e36",
+    "compare.py": "641e831e1199e43a709452ae90d0374d6b681043a1df198d46de6f51dc37706d",
+    "data.py": "0818c65a1df63794faf29c5db556b86eb2b48709864916654d230a390571996c",
+    "ehsa.py": "795ce7657b3287de9dbfba24dd2a39e7062e5c5ad0bf91785b4e027c4b7a0d4f",
+    "forecast_ehsa.py": "4acac5aca14cf6ccc96b2a1943e0e76bd0bb2c6cb2a3ca9a7814fd9617a3e52e",
+    "gwfm.py": "96c4ae4f4c44f44e027abd16e00d38000cae3bbcf50b6040ee1335b39efb6f4c"
+  }
+}

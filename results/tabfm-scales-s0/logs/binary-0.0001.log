@@ -1,0 +1,8 @@
+Loading weights from local directory
+task=binary lr=0.0001 scales=8192 identity=exact resume=0
+step=1 validation=0.719243 best=0.719243 elapsed_s=2.5 peak_MiB=3242
+step=100 validation=0.719231 best=0.719231 elapsed_s=12.0 peak_MiB=3242
+step=200 validation=0.719109 best=0.719109 elapsed_s=21.6 peak_MiB=3242
+step=300 validation=0.719121 best=0.719109 elapsed_s=31.1 peak_MiB=3242
+step=400 validation=0.719115 best=0.719109 elapsed_s=40.5 peak_MiB=3242
+step=500 validation=0.719157 best=0.719109 elapsed_s=50.1 peak_MiB=3242

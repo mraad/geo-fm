@@ -1,0 +1,180 @@
+
+-- Golden Search Results ---
+Number of Neighbors      AICc
+30                  1396.0024
+103                 1437.0140
+58                  1414.9108
+75                  1425.8709
+47                  1408.5055
+41                  1404.1886
+37                  1401.2381
+34                  1398.8625
+33                  1398.7144
+32                  1397.2029
+31                  1396.1229
+----------------------------
+
+WARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.
+
+----- Analysis Details ----
+Number of Features       103
+Dependent Variable    TARGET
+Explanatory Variables     X1
+                          X2
+Number of Neighbors       31
+---------------------------
+
+------------------ Model Diagnostics -------------------
+R2                                                 0.8138
+AdjR2                                              0.7586
+AICc                                            1396.1229
+Sigma-Squared                                  36461.6535
+Sigma-Squared MLE                              28209.2692
+Effective Degrees of Freedom                      79.6880
+Adjusted Critical Value of Pseudo-t Statistics     2.6983
+--------------------------------------------------------
+
+ERROR 110256: The Prediction Locations must be within the 30% extended boundary box of the Input Features.
+
+-- Golden Search Results ---
+Number of Neighbors      AICc
+30                  1396.0024
+103                 1437.0140
+58                  1414.9108
+75                  1425.8709
+47                  1408.5055
+41                  1404.1886
+37                  1401.2381
+34                  1398.8625
+33                  1398.7144
+32                  1397.2029
+31                  1396.1229
+----------------------------
+
+WARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.
+
+----- Analysis Details ----
+Number of Features       103
+Dependent Variable    TARGET
+Explanatory Variables     X1
+                          X2
+Number of Neighbors       31
+---------------------------
+
+------------------ Model Diagnostics -------------------
+R2                                                 0.8138
+AdjR2                                              0.7586
+AICc                                            1396.1229
+Sigma-Squared                                  36461.6535
+Sigma-Squared MLE                              28209.2692
+Effective Degrees of Freedom                      79.6880
+Adjusted Critical Value of Pseudo-t Statistics     2.6983
+--------------------------------------------------------
+
+
+-- Golden Search Results ---
+Number of Neighbors      AICc
+30                  1428.4454
+104                 1454.1744
+58                  1443.1359
+76                  1447.1006
+47                  1434.7394
+41                  1433.4768
+37                  1431.1753
+34                  1429.7320
+33                  1429.9809
+35                  1430.3066
+----------------------------
+
+WARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.
+
+----- Analysis Details ----
+Number of Features       104
+Dependent Variable    TARGET
+Explanatory Variables     X1
+                          X2
+Number of Neighbors       35
+---------------------------
+
+------------------ Model Diagnostics -------------------
+R2                                                 0.7606
+AdjR2                                              0.6954
+AICc                                            1430.3066
+Sigma-Squared                                  44901.2490
+Sigma-Squared MLE                              35385.6052
+Effective Degrees of Freedom                      81.9599
+Adjusted Critical Value of Pseudo-t Statistics     2.6823
+--------------------------------------------------------
+
+
+-- Golden Search Results ---
+Number of Neighbors      AICc
+30                  1387.3880
+103                 1398.9264
+58                  1393.5569
+75                  1395.7500
+47                  1391.1338
+41                  1390.6640
+37                  1388.9611
+34                  1388.4065
+33                  1387.5940
+32                  1387.5107
+----------------------------
+
+WARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.
+
+----- Analysis Details ----
+Number of Features       103
+Dependent Variable    TARGET
+Explanatory Variables     X1
+                          X2
+Number of Neighbors       32
+---------------------------
+
+------------------ Model Diagnostics -------------------
+R2                                                 0.7402
+AdjR2                                              0.6581
+AICc                                            1387.5107
+Sigma-Squared                                  33239.6846
+Sigma-Squared MLE                              25330.9384
+Effective Degrees of Freedom                      78.4931
+Adjusted Critical Value of Pseudo-t Statistics     2.7134
+--------------------------------------------------------
+
+ERROR 110256: The Prediction Locations must be within the 30% extended boundary box of the Input Features.
+
+-- Golden Search Results ---
+Number of Neighbors      AICc
+30                  1387.3880
+103                 1398.9264
+58                  1393.5569
+75                  1395.7500
+47                  1391.1338
+41                  1390.6640
+37                  1388.9611
+34                  1388.4065
+33                  1387.5940
+32                  1387.5107
+----------------------------
+
+WARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.
+
+----- Analysis Details ----
+Number of Features       103
+Dependent Variable    TARGET
+Explanatory Variables     X1
+                          X2
+Number of Neighbors       32
+---------------------------
+
+------------------ Model Diagnostics -------------------
+R2                                                 0.7402
+AdjR2                                              0.6581
+AICc                                            1387.5107
+Sigma-Squared                                  33239.6846
+Sigma-Squared MLE                              25330.9384
+Effective Degrees of Freedom                      78.4931
+Adjusted Critical Value of Pseudo-t Statistics     2.7134
+--------------------------------------------------------
+
+done 155

@@ -1,0 +1,66 @@
+{
+  "synthetic_continuous": {
+    "corr_with_gwr": {
+      "INTRCPT": 0.12431670661958699,
+      "C_X1": 0.9459552215098712,
+      "C_X2": 0.9528708641057686
+    },
+    "coef_rmse": {
+      "global_gw_tabfm": {
+        "INTRCPT": 0.5410284118923978,
+        "C_X1": 0.2511055255069985,
+        "C_X2": 0.3232533303212348
+      },
+      "gwr": {
+        "INTRCPT": 0.14191872715149328,
+        "C_X1": 0.15067041304984738,
+        "C_X2": 0.2712596769963583
+      }
+    }
+  },
+  "georgia_continuous": {
+    "corr_with_gwr": {
+      "INTRCPT": 0.10924888382362988,
+      "C_X1": 0.5153634098003922,
+      "C_X2": 0.26846840378880493,
+      "C_X3": 0.19408313700286794
+    }
+  },
+  "synthetic_binary": {
+    "corr_with_gwr": {
+      "INTRCPT": 0.06500495154273231,
+      "C_X1": 0.19287316959154552,
+      "C_X2": 0.14233649006562155
+    },
+    "coef_rmse": {
+      "global_gw_tabfm": {
+        "INTRCPT": 1.1634889226487164,
+        "C_X1": 1.2185258124197629,
+        "C_X2": 1.5058564813604578
+      },
+      "gwr": {
+        "INTRCPT": 0.25151473967783744,
+        "C_X1": 0.4633870671226689,
+        "C_X2": 0.8281559730734208
+      }
+    }
+  },
+  "georgia_binary": {
+    "corr_with_gwr": {
+      "INTRCPT": 0.13233362128057805,
+      "C_X1": 0.3264441354269235,
+      "C_X2": 0.14159053635903784,
+      "C_X3": 0.28826173063478094
+    }
+  },
+  "sources": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bench.py": "208e4af4e4fabc6a189cbac74fe6e7218f92a4fc3366ca6b80c1fb48f2e9a056",
+    "bench_ehsa.py": "1e9cf912e2cccf31c7205754017b81c5250fa732596f1b2ee6ba354a13e38654",
+    "bench_wells.py": "094e8bb5b1dc02c52954d138c4e148c1677df31c76658af44b924101ce9c4e36",
+    "data.py": "8a614f4a3b77265fc114bcdb28d907ee77b06259752164bb198346885ef82a63",
+    "ehsa.py": "795ce7657b3287de9dbfba24dd2a39e7062e5c5ad0bf91785b4e027c4b7a0d4f",
+    "forecast_ehsa.py": "4acac5aca14cf6ccc96b2a1943e0e76bd0bb2c6cb2a3ca9a7814fd9617a3e52e",
+    "gwfm.py": "96c4ae4f4c44f44e027abd16e00d38000cae3bbcf50b6040ee1335b39efb6f4c"
+  }
+}

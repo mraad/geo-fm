@@ -1,0 +1,22 @@
+{
+ "dataset": "sdoh",
+ "task": "continuous",
+ "seed": 3,
+ "n": 10000,
+ "p": 14,
+ "oos": {
+  "tabfm_satclip_xy": {
+   "rmse": 5.688109790163437,
+   "r2": 0.8074057198102863
+  }
+ },
+ "k_gwr": [],
+ "gwr_min_neighbors": [],
+ "fold_seconds": {
+  "0": 1.8,
+  "1": 1.8,
+  "2": 1.8,
+  "3": 1.9,
+  "4": 1.7
+ }
+}

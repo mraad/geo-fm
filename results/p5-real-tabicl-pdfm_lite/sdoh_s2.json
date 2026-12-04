@@ -1,0 +1,22 @@
+{
+ "dataset": "sdoh",
+ "task": "continuous",
+ "seed": 2,
+ "n": 10000,
+ "p": 14,
+ "oos": {
+  "tabfm_pdfm_lite_xy": {
+   "rmse": 5.611831434138614,
+   "r2": 0.8125365182393578
+  }
+ },
+ "k_gwr": [],
+ "gwr_min_neighbors": [],
+ "fold_seconds": {
+  "0": 1.9,
+  "1": 1.9,
+  "2": 1.8,
+  "3": 1.8,
+  "4": 2.0
+ }
+}

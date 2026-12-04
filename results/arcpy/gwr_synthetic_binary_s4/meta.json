@@ -1,0 +1,32 @@
+{
+ "arcgis": "3.8.1",
+ "features": [
+  "X1",
+  "X2"
+ ],
+ "binary": true,
+ "neighbors": [
+  200,
+  157,
+  183,
+  230,
+  161
+ ],
+ "prediction_field": "PROB_1",
+ "last_fields": [
+  "OBJECTID",
+  "Shape",
+  "SOURCE_ID",
+  "X1",
+  "X2",
+  "PROB_1",
+  "PREDICTED",
+  "INTRCPT",
+  "C_X1",
+  "C_X2",
+  "NUM_NEIGHS"
+ ],
+ "messages": [
+  "Start Time: Wednesday, December 2, 2026 6:06:07 PM\n\n-- Golden Search Results --\nNumber of Neighbors     AICc\n30                  436.0744\n500                 365.3285\n210                 346.9095\n320                 353.1122\n141                 346.0183\n99                  352.8394\n167                 345.4924\n183                 345.7927\n157                 345.6678\n173                 345.8567\n163                 345.3642\n161                 345.4232\n---------------------------\n\nWARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.\n\n----- Analysis Details ----\nNumber of Features       500\nDependent Variable    TARGET\nExplanatory Variables     X1\n                          X2\nNumber of Neighbors      161\n---------------------------\n\n--------------------- Model Diagnostics ---------------------\nDeviance explained by the global model (non-spatial)    0.4737\nDeviance explained by the local model                   0.5768\nDeviance explained by the local model vs global model   0.1958\nAICc                                                  345.4232\nSigma-Squared                                          19.8635\nSigma-Squared MLE                                      20.8727\nEffective Degrees of Freedom                          525.4027\nAdjusted Critical Value of Pseudo-t Statistics          2.7557\n-------------------------------------------------------------\n\nSucceeded at Wednesday, December 2, 2026 6:06:11 PM (Elapsed Time: 4.65 seconds)"
+ ]
+}

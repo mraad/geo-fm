@@ -1,0 +1,22 @@
+{
+ "dataset": "pm25",
+ "task": "continuous",
+ "seed": 0,
+ "n": 1456,
+ "p": 7,
+ "oos": {
+  "tabfm_global_xy": {
+   "rmse": 8.965970377411091,
+   "r2": 0.5684385913131648
+  }
+ },
+ "k_gwr": [],
+ "gwr_min_neighbors": [],
+ "fold_seconds": {
+  "0": 5.6,
+  "1": 5.4,
+  "2": 5.2,
+  "3": 7.6,
+  "4": 5.8
+ }
+}

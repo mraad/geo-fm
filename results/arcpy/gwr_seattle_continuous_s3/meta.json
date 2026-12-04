@@ -1,0 +1,50 @@
+{
+ "arcgis": "3.8.1",
+ "features": [
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5",
+  "X6"
+ ],
+ "binary": false,
+ "neighbors": [
+  144,
+  160,
+  144,
+  144,
+  160
+ ],
+ "min_neighbors": [
+  60,
+  60,
+  60,
+  60,
+  60
+ ],
+ "prediction_field": "PREDICTED",
+ "last_fields": [
+  "OBJECTID",
+  "Shape",
+  "SOURCE_ID",
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5",
+  "X6",
+  "PREDICTED",
+  "INTRCPT",
+  "C_X1",
+  "C_X2",
+  "C_X3",
+  "C_X4",
+  "C_X5",
+  "C_X6",
+  "NUM_NEIGHS"
+ ],
+ "messages": [
+  "Start Time: Thursday, December 3, 2026 2:49:57 AM\nWARNING 110251: 171 locations with coincident features should be considered carefully when interpreting the results of this tool.\n\n--- Golden Search Results ----\nNumber of Neighbors        AICc\n60                  -15297.3890\n1000                -15009.4299\n419                 -15835.0403\n641                 -15493.3129\n282                 -16040.1761\n197                 -16157.2224\n145                 -16185.2094\n112                 -16104.1548\n165                 -16187.4221\n177                 -16177.3866\n157                 -16189.0238\n152                 -16188.8225\n160                 -16188.7363\n------------------------------\n\nWARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.\n\n----- Analysis Details ----\nNumber of Features      7283\nDependent Variable    TARGET\nExplanatory Variables     X1\n                          X2\n                          X3\n                          X4\n                          X5\n                          X6\nNumber of Neighbors      160\n---------------------------\n\n------------------- Model Diagnostics -------------------\nR2                                                  0.9081\nAdjR2                                               0.8924\nAICc                                           -16188.7363\nSigma-Squared                                       0.0058\nSigma-Squared MLE                                   0.0049\nEffective Degrees of Freedom                     6222.0884\nAdjusted Critical Value of Pseudo-t Statistics      3.5191\n---------------------------------------------------------\n\nSucceeded at Thursday, December 3, 2026 2:50:14 AM (Elapsed Time: 17.55 seconds)"
+ ]
+}

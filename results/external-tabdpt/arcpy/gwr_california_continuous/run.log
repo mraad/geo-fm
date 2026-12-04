@@ -1,0 +1,235 @@
+WARNING 110251: 1535 locations with coincident features should be considered carefully when interpreting the results of this tool.
+
+--- Golden Search Results ----
+Number of Neighbors        AICc
+30                  219630.8688
+1000                219790.3407
+401                 217791.0635
+629                 218792.8692
+259                 217056.1135
+172                 216412.2544
+117                 215886.5853
+84                  215661.8693
+63                  215808.1222
+97                  215729.8273
+76                  215643.4171
+71                  215679.9807
+79                  215641.6528
+81                  215647.7533
+78                  215633.0348
+77                  215640.2244
+------------------------------
+
+WARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.
+WARNING 110259: At least one local regression had very limited variation after applying the weights. Use caution when interpreting the results.
+
+----- Analysis Details ----
+Number of Features      8911
+Dependent Variable    TARGET
+Explanatory Variables     X1
+                          X2
+                          X3
+                          X4
+                          X5
+                          X6
+Number of Neighbors       77
+---------------------------
+
+--------------------- Model Diagnostics ---------------------
+R2                                                      0.9107
+AdjR2                                                   0.8772
+AICc                                               215640.2244
+Sigma-Squared                                  1515768054.8415
+Sigma-Squared MLE                              1102874191.7009
+Effective Degrees of Freedom                         6483.6516
+Adjusted Critical Value of Pseudo-t Statistics          3.7405
+-------------------------------------------------------------
+
+WARNING 110251: 1423 locations with coincident features should be considered carefully when interpreting the results of this tool.
+
+--- Golden Search Results ----
+Number of Neighbors        AICc
+30                  178328.5115
+1000                179066.3865
+401                 177005.2094
+629                 177806.9164
+259                 176327.2900
+172                 175745.1995
+117                 175261.4947
+84                  175037.3891
+63                  175076.4107
+97                  175098.6659
+76                  175001.1495
+71                  175019.6856
+79                  175009.1088
+74                  175001.1998
+77                  175003.1556
+75                  175006.3963
+------------------------------
+
+WARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.
+WARNING 110259: At least one local regression had very limited variation after applying the weights. Use caution when interpreting the results.
+
+----- Analysis Details ----
+Number of Features      7189
+Dependent Variable    TARGET
+Explanatory Variables     X1
+                          X2
+                          X3
+                          X4
+                          X5
+                          X6
+Number of Neighbors       75
+---------------------------
+
+--------------------- Model Diagnostics ---------------------
+R2                                                      0.9097
+AdjR2                                                   0.8754
+AICc                                               175006.3963
+Sigma-Squared                                  1744188498.7703
+Sigma-Squared MLE                              1264063401.4938
+Effective Degrees of Freedom                         5210.0744
+Adjusted Critical Value of Pseudo-t Statistics          3.6893
+-------------------------------------------------------------
+
+WARNING 110251: 1025 locations with coincident features should be considered carefully when interpreting the results of this tool.
+
+--- Golden Search Results ----
+Number of Neighbors        AICc
+30                  156957.0007
+1000                157782.2522
+401                 155945.2423
+629                 156721.2953
+259                 155312.2796
+172                 154809.5947
+117                 154406.1894
+84                  154205.1102
+63                  154207.5975
+97                  154291.5217
+76                  154166.3629
+71                  154179.2968
+79                  154169.8907
+74                  154168.7373
+77                  154158.2285
+78                  154159.8213
+------------------------------
+
+WARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.
+WARNING 110259: At least one local regression had very limited variation after applying the weights. Use caution when interpreting the results.
+
+----- Analysis Details ----
+Number of Features      6353
+Dependent Variable    TARGET
+Explanatory Variables     X1
+                          X2
+                          X3
+                          X4
+                          X5
+                          X6
+Number of Neighbors       78
+---------------------------
+
+--------------------- Model Diagnostics ---------------------
+R2                                                      0.9223
+AdjR2                                                   0.8940
+AICc                                               154159.8213
+Sigma-Squared                                  1625996077.0142
+Sigma-Squared MLE                              1192873253.2498
+Effective Degrees of Freedom                         4660.7270
+Adjusted Critical Value of Pseudo-t Statistics          3.6504
+-------------------------------------------------------------
+
+WARNING 110251: 1308 locations with coincident features should be considered carefully when interpreting the results of this tool.
+
+--- Golden Search Results ----
+Number of Neighbors        AICc
+30                  190071.0971
+1000                190153.0055
+401                 188298.4793
+629                 189169.9472
+259                 187650.6425
+172                 187130.9322
+117                 186654.1899
+84                  186451.4151
+63                  186576.8852
+97                  186524.7262
+76                  186461.6427
+89                  186474.4465
+81                  186460.9596
+86                  186455.4385
+83                  186453.5846
+85                  186453.9261
+------------------------------
+
+WARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.
+WARNING 110259: At least one local regression had very limited variation after applying the weights. Use caution when interpreting the results.
+
+----- Analysis Details ----
+Number of Features      7712
+Dependent Variable    TARGET
+Explanatory Variables     X1
+                          X2
+                          X3
+                          X4
+                          X5
+                          X6
+Number of Neighbors       85
+---------------------------
+
+--------------------- Model Diagnostics ---------------------
+R2                                                      0.9046
+AdjR2                                                   0.8732
+AICc                                               186453.9261
+Sigma-Squared                                  1525348189.2424
+Sigma-Squared MLE                              1147460440.3940
+Effective Degrees of Freedom                         5801.4393
+Adjusted Critical Value of Pseudo-t Statistics          3.6795
+-------------------------------------------------------------
+
+WARNING 110251: 1757 locations with coincident features should be considered carefully when interpreting the results of this tool.
+
+--- Golden Search Results ----
+Number of Neighbors        AICc
+30                  242954.8255
+1000                243489.2355
+401                 241121.7667
+629                 242217.1031
+259                 240246.1697
+172                 239518.2059
+117                 238902.1659
+84                  238626.3830
+63                  238719.1689
+97                  238725.7068
+76                  238594.1176
+71                  238626.7145
+79                  238602.9697
+74                  238601.1845
+77                  238591.3241
+78                  238588.8803
+------------------------------
+
+WARNING 110259: At least one local regression had very limited variation after applying the weights. Use caution when interpreting the results.
+
+----- Analysis Details ----
+Number of Features      9835
+Dependent Variable    TARGET
+Explanatory Variables     X1
+                          X2
+                          X3
+                          X4
+                          X5
+                          X6
+Number of Neighbors       78
+---------------------------
+
+--------------------- Model Diagnostics ---------------------
+R2                                                      0.9112
+AdjR2                                                   0.8786
+AICc                                               238588.8803
+Sigma-Squared                                  1616596909.9920
+Sigma-Squared MLE                              1182218427.6510
+Effective Degrees of Freedom                         7192.3422
+Adjusted Critical Value of Pseudo-t Statistics          3.7616
+-------------------------------------------------------------
+
+done 10000

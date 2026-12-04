@@ -1,0 +1,47 @@
+{
+ "arcgis": "3.8.1",
+ "features": [
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5",
+  "X6",
+  "X7",
+  "X8",
+  "X9",
+  "X10",
+  "X11",
+  "X12",
+  "x",
+  "y"
+ ],
+ "binary": true,
+ "last_fields": [
+  "OBJECTID",
+  "Shape",
+  "SOURCE_ID",
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5",
+  "X6",
+  "X7",
+  "X8",
+  "X9",
+  "X10",
+  "X11",
+  "X12",
+  "X",
+  "Y",
+  "PREDICTED",
+  "PRED_PROB",
+  "PROB_01",
+  "PROB_02"
+ ],
+ "messages": [
+  "Start Time: Thursday, December 3, 2026 7:29:04 AM\nRandom Seed: 94423\nWARNING 110236: The dataset is unbalanced, the variable to predict contains the following categories with low number of features: 0 [406]\nWARNING 110233: At least one explanatory variable contains a category with relatively few records.\n\n--------------- Model Characteristics ---------------\nNumber of Trees                                   100\nLeaf Size                                           1\nTree Depth Range                               84-180\nMean Tree Depth                                   126\n% of Training Available per Tree                  100\nNumber of Randomly Sampled Variables                3\n% of Training Data Excluded for Validation          0\n\n------- Model Out of Bag Errors --------\nNumber of Trees           50          100\nMSE                   11.916       11.420\n                                         \n0                     51.708       52.439\n1                      4.892        4.226\n\n---------- Top Variable Importance -----------\nVariable              Importance              %\nX8                          3.60              9\nX1                          3.48              8\nX3                          3.35              8\nx                           3.16              8\nX5                          3.13              7\nX9                          3.10              7\nX11                         3.09              7\nX10                         3.04              7\nX4                          3.04              7\ny                           2.82              7\nX6                          2.71              6\nX7                          2.57              6\nX12                         2.44              6\nX2                          2.34              6\n\n-- Training Data: Classification Diagnostics ---\nCategory   F1-Score    MCC   Sensitivity   Accuracy\n0              1.00   1.00          1.00       1.00\n1              1.00   1.00          1.00       1.00\nAll            1.00   1.00            NA       1.00\n*Predictions for the data used to train the model compared to the observed categories for those features\n\n\n\n------------------- Explanatory Variable Range Diagnostics ------------------\nVariable   Training             Prediction                   Share                \n           Minimum    Maximum   Minimum      Maximum   Training(a)   Prediction(c)\nX1         5.38       16.08     6.51         14.80            1.00            0.77\nX2         3.60       43.50     4.70         31.50            1.00            0.67\nX3         6.40       37.20     6.60         39.80            1.00           0.99+\nX4         12.10      49.50     14.10        40.10            1.00            0.70\nX5         8.80       25.60     9.90         20.30            1.00            0.62\nX6         12.70      34.30     13.50        30.00            1.00            0.76\nX7         65.00      86.10     66.90        87.00            1.00           0.91+\nX8         -3.12      3.03      -2.53        2.28             1.00            0.78\nX9         -3.53      4.11      -2.51        3.95             1.00            0.85\nX10        -3.88      3.53      -2.62        2.14             1.00            0.64\nX11        -3.89      4.50      -1.20        3.31             1.00            0.54\nX12        -3.94      4.21      -2.23        3.33             1.00            0.68\nx          -2298.02   2122.56   -1366.68     2194.09          1.00           0.79+\ny          344.96     3131.28   367.16       2936.33          1.00            0.92\n(a) % of overlap between the ranges of the training data and the input explanatory variable\n(c) % of overlap between the ranges of the training data and the prediction data\n*  Data ranges do not coincide. Training or validation is occurring with incomplete data.\n+  Ranges of the training data and prediction data do not coincide and the tool is attempting to extrapolate.\n\nSucceeded at Thursday, December 3, 2026 7:29:08 AM (Elapsed Time: 4.18 seconds)",
+  "Start Time: Thursday, December 3, 2026 7:29:08 AM\nRandom Seed: 94423\nWARNING 110236: The dataset is unbalanced, the variable to predict contains the following categories with low number of features: 0 [406]\nWARNING 110233: At least one explanatory variable contains a category with relatively few records.\n\n-------------- Model Characteristics ---------------\nNumber of Trees                                  100\nLeaf Size                                          1\nTree Depth Range                                 6-6\nMean Tree Depth                                    6\n% of Training Available per Tree                 100\nNumber of Randomly Sampled Variables               3\n% of Training Data Excluded for Validation         0\nL2 Regularization (Lambda)                      1.00\nMinimum Loss Reduction for Splits (Gamma)       0.00\nLearning Rate (Eta)                             0.30\nMaximum Number of Bins for Searching Splits        0\n\n-------------------------------------- Top Variable Importance --------------------------------------\nVariable              Importance (Gain)               %              Importance (Weight)               %\nX8                              5884.72              17                          4416.15              12\nX3                              5485.05              16                          4708.91              13\nX4                              4137.83              12                          3205.20               9\nx                               3818.84              11                          3423.55               9\nX7                              3769.40              11                          3119.22               9\nX9                              3207.34               9                          3219.77               9\nX10                             2355.01               7                          2148.94               6\nX1                              1588.09               5                          2801.14               8\nX5                              1311.32               4                          2525.51               7\nX12                             1166.37               3                          1616.68               4\nX6                               797.60               2                          1589.89               4\ny                                511.94               1                          1357.65               4\nX2                               501.87               1                          1178.25               3\nX11                              357.87               1                          1383.81               4\n\n-- Training Data: Classification Diagnostics ---\nCategory   F1-Score    MCC   Sensitivity   Accuracy\n0              1.00   1.00          1.00       1.00\n1              1.00   1.00          1.00       1.00\nAll            1.00   1.00            NA       1.00\n*Predictions for the data used to train the model compared to the observed categories for those features\n\n\n\n------------------- Explanatory Variable Range Diagnostics ------------------\nVariable   Training             Prediction                   Share                \n           Minimum    Maximum   Minimum      Maximum   Training(a)   Prediction(c)\nX1         5.38       16.08     6.51         14.80            1.00            0.77\nX2         3.60       43.50     4.70         31.50            1.00            0.67\nX3         6.40       37.20     6.60         39.80            1.00           0.99+\nX4         12.10      49.50     14.10        40.10            1.00            0.70\nX5         8.80       25.60     9.90         20.30            1.00            0.62\nX6         12.70      34.30     13.50        30.00            1.00            0.76\nX7         65.00      86.10     66.90        87.00            1.00           0.91+\nX8         -3.12      3.03      -2.53        2.28             1.00            0.78\nX9         -3.53      4.11      -2.51        3.95             1.00            0.85\nX10        -3.88      3.53      -2.62        2.14             1.00            0.64\nX11        -3.89      4.50      -1.20        3.31             1.00            0.54\nX12        -3.94      4.21      -2.23        3.33             1.00            0.68\nx          -2298.02   2122.56   -1366.68     2194.09          1.00           0.79+\ny          344.96     3131.28   367.16       2936.33          1.00            0.92\n(a) % of overlap between the ranges of the training data and the input explanatory variable\n(c) % of overlap between the ranges of the training data and the prediction data\n*  Data ranges do not coincide. Training or validation is occurring with incomplete data.\n+  Ranges of the training data and prediction data do not coincide and the tool is attempting to extrapolate.\n\nSucceeded at Thursday, December 3, 2026 7:29:10 AM (Elapsed Time: 1.73 seconds)"
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "arcgis": "3.8.1",
+ "features": [
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5",
+  "X6",
+  "X7",
+  "X8",
+  "X9",
+  "X10",
+  "X11",
+  "X12"
+ ],
+ "binary": true,
+ "neighbors": [
+  376,
+  404,
+  316,
+  424,
+  378
+ ],
+ "min_neighbors": [
+  240,
+  240,
+  240,
+  240,
+  240
+ ],
+ "n_nearest_local_model": [
+  1,
+  0,
+  0,
+  0,
+  0
+ ],
+ "prediction_field": "PROB_1",
+ "last_fields": [
+  "OBJECTID",
+  "Shape",
+  "SOURCE_ID",
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5",
+  "X6",
+  "X7",
+  "X8",
+  "X9",
+  "X10",
+  "X11",
+  "X12",
+  "PROB_1",
+  "PREDICTED",
+  "INTRCPT",
+  "C_X1",
+  "C_X2",
+  "C_X3",
+  "C_X4",
+  "C_X5",
+  "C_X6",
+  "C_X7",
+  "C_X8",
+  "C_X9",
+  "C_X10",
+  "C_X11",
+  "C_X12",
+  "NUM_NEIGHS"
+ ],
+ "messages": [
+  "Start Time: Thursday, December 3, 2026 7:37:48 AM\n\n-- Golden Search Results ---\nNumber of Neighbors      AICc\n240                 1590.3475\n1000                1096.5475\n530                 1020.7488\n710                 1048.9227\n419                 1004.6969\n351                  999.9123\n309                 1007.6976\n377                  999.0764\n393                 1000.0413\n367                 1144.9772\n383                 1071.4831\n373                  999.2575\n379                 1071.3885\n376                 1001.4564\n378                 1070.8998\n----------------------------\n\nWARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.\nWARNING 110259: At least one local regression had very limited variation after applying the weights. Use caution when interpreting the results.\n\n----- Analysis Details ----\nNumber of Features      2347\nDependent Variable    TARGET\nExplanatory Variables     X1\n                          X2\n                          X3\n                          X4\n                          X5\n                          X6\n                          X7\n                          X8\n                          X9\n                         X10\n                         X11\n                         X12\nNumber of Neighbors      378\n---------------------------\n\n---------------------------------- Model Diagnostics ----------------------------------\nDeviance explained by the global model (non-spatial)                              0.2125\nDeviance explained by the local model                                             0.6367\nDeviance explained by the local model vs global model                             0.5386\nAICc                                                                           1070.8998\nSigma-Squared                                          2806080730680805764680908800.0000\nSigma-Squared MLE                                     58431491923521091420637102080.0000\nEffective Degrees of Freedom                                                  48871.9765\nAdjusted Critical Value of Pseudo-t Statistics                                    2.8806\n---------------------------------------------------------------------------------------\n\nWARNING 110249: Input variables number is 12, will only use the first 10 to create the scatter plot matrix.\nSucceeded at Thursday, December 3, 2026 7:39:13 AM (Elapsed Time: 1 minutes 25 seconds)"
+ ]
+}

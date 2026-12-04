@@ -1,0 +1,46 @@
+continuous fold 0: k_gwr=47 k_gw_tabfm=- 45s
+continuous fold 1: k_gwr=47 k_gw_tabfm=- 58s
+continuous fold 2: k_gwr=41 k_gw_tabfm=- 64s
+continuous fold 3: k_gwr=39 k_gw_tabfm=- 59s
+continuous fold 4: k_gwr=47 k_gw_tabfm=- 35s
+binary fold 0: k_gwr=200 k_gw_tabfm=- 45s
+binary fold 1: k_gwr=157 k_gw_tabfm=- 34s
+binary fold 2: k_gwr=183 k_gw_tabfm=- 39s
+binary fold 3: k_gwr=230 k_gw_tabfm=- 35s
+binary fold 4: k_gwr=161 k_gw_tabfm=- 42s
+{
+ "continuous": {
+  "global_linear": {
+   "rmse": 1.5729902843721522,
+   "r2": 0.8682824263805702
+  },
+  "gwr": {
+   "rmse": 0.7380744243872516,
+   "r2": 0.9710004035421119
+  },
+  "tabfm_global_xy": {
+   "rmse": 0.7352135928261117,
+   "r2": 0.9712247770544754
+  }
+ },
+ "binary": {
+  "global_linear": {
+   "log_loss": 0.3688904053325748,
+   "accuracy": 0.8384,
+   "macro_f1": 0.8383586198066706,
+   "brier": 0.11668422429673438
+  },
+  "gwr": {
+   "log_loss": 0.3494276045411239,
+   "accuracy": 0.84,
+   "macro_f1": 0.8399963135150634,
+   "brier": 0.11006536254939965
+  },
+  "tabfm_global_xy": {
+   "log_loss": 0.3681780679189268,
+   "accuracy": 0.8336,
+   "macro_f1": 0.8335961660556659,
+   "brier": 0.11709925301926705
+  }
+ }
+}

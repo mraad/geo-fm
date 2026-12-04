@@ -1,0 +1,41 @@
+{
+ "arcgis": "3.8.1",
+ "features": [
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5"
+ ],
+ "binary": false,
+ "neighbors": [
+  72,
+  98,
+  94,
+  108,
+  109
+ ],
+ "prediction_field": "PREDICTED",
+ "last_fields": [
+  "OBJECTID",
+  "Shape",
+  "SOURCE_ID",
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5",
+  "RAW_PRED",
+  "PREDICTED",
+  "INTRCPT",
+  "C_X1",
+  "C_X2",
+  "C_X3",
+  "C_X4",
+  "C_X5",
+  "NUM_NEIGHS"
+ ],
+ "messages": [
+  "Start Time: Wednesday, December 2, 2026 8:14:33 PM\n\n-- Golden Search Results --\nNumber of Neighbors     AICc\n30                  434.8431\n234                 330.5747\n108                 322.1563\n156                 327.1806\n78                  323.9095\n126                 324.9663\n97                  322.3674\n115                 322.9278\n104                 322.3503\n111                 322.8595\n106                 322.3866\n109                 322.4632\n---------------------------\n\nWARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.\n\n----- Analysis Details ----\nNumber of Features       234\nDependent Variable    TARGET\nExplanatory Variables     X1\n                          X2\n                          X3\n                          X4\n                          X5\nNumber of Neighbors      109\n---------------------------\n\n---------------------- Model Diagnostics ----------------------\nDeviance explained by the global model (non-spatial)      0.9933\nDeviance explained by the local model                     0.9944\nDeviance explained by the local model vs global model     0.1697\nAICc                                                    322.4632\nSigma-Squared                                         87576.2615\nSigma-Squared MLE                                     81581.6718\nEffective Degrees of Freedom                            217.9827\nAdjusted Critical Value of Pseudo-t Statistics            2.5017\n---------------------------------------------------------------\n\nSucceeded at Wednesday, December 2, 2026 8:14:37 PM (Elapsed Time: 3.26 seconds)"
+ ]
+}

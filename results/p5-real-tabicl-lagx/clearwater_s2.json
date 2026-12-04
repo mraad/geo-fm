@@ -1,0 +1,24 @@
+{
+ "dataset": "clearwater",
+ "task": "binary",
+ "seed": 2,
+ "n": 239,
+ "p": 6,
+ "oos": {
+  "tabfm_lagx_xy": {
+   "log_loss": 0.5870322235086487,
+   "accuracy": 0.6778242677824268,
+   "macro_f1": 0.670344827586207,
+   "brier": 0.20284229128439382
+  }
+ },
+ "k_gwr": [],
+ "gwr_min_neighbors": [],
+ "fold_seconds": {
+  "0": 0.2,
+  "1": 0.2,
+  "2": 0.3,
+  "3": 0.2,
+  "4": 0.2
+ }
+}

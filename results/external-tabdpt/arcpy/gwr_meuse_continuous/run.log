@@ -1,0 +1,255 @@
+
+-- Golden Search Results ---
+Number of Neighbors      AICc
+30                  1679.0968
+124                 1723.7619
+66                  1701.0876
+88                  1711.6976
+52                  1695.4342
+44                  1690.7685
+38                  1686.4450
+35                  1683.2363
+33                  1681.6358
+32                  1679.9556
+31                  1679.2518
+----------------------------
+
+WARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.
+
+----- Analysis Details ----
+Number of Features       124
+Dependent Variable    TARGET
+Explanatory Variables     X1
+                          X2
+Number of Neighbors       31
+---------------------------
+
+------------------ Model Diagnostics -------------------
+R2                                                 0.8059
+AdjR2                                              0.7484
+AICc                                            1679.2518
+Sigma-Squared                                  36227.7821
+Sigma-Squared MLE                              28011.9533
+Effective Degrees of Freedom                      95.8790
+Adjusted Critical Value of Pseudo-t Statistics     2.7547
+--------------------------------------------------------
+
+ERROR 110256: The Prediction Locations must be within the 30% extended boundary box of the Input Features.
+
+-- Golden Search Results ---
+Number of Neighbors      AICc
+30                  1679.0968
+124                 1723.7619
+66                  1701.0876
+88                  1711.6976
+52                  1695.4342
+44                  1690.7685
+38                  1686.4450
+35                  1683.2363
+33                  1681.6358
+32                  1679.9556
+31                  1679.2518
+----------------------------
+
+WARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.
+
+----- Analysis Details ----
+Number of Features       124
+Dependent Variable    TARGET
+Explanatory Variables     X1
+                          X2
+Number of Neighbors       31
+---------------------------
+
+------------------ Model Diagnostics -------------------
+R2                                                 0.8059
+AdjR2                                              0.7484
+AICc                                            1679.2518
+Sigma-Squared                                  36227.7821
+Sigma-Squared MLE                              28011.9533
+Effective Degrees of Freedom                      95.8790
+Adjusted Critical Value of Pseudo-t Statistics     2.7547
+--------------------------------------------------------
+
+
+-- Golden Search Results ---
+Number of Neighbors      AICc
+30                  1688.2917
+124                 1733.0927
+66                  1717.4049
+88                  1728.2655
+52                  1708.9790
+44                  1702.3465
+38                  1698.2353
+35                  1696.1716
+33                  1693.1472
+32                  1690.9763
+31                  1688.9328
+----------------------------
+
+WARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.
+
+----- Analysis Details ----
+Number of Features       124
+Dependent Variable    TARGET
+Explanatory Variables     X1
+                          X2
+Number of Neighbors       31
+---------------------------
+
+------------------ Model Diagnostics -------------------
+R2                                                 0.7812
+AdjR2                                              0.7133
+AICc                                            1688.9328
+Sigma-Squared                                  38675.4931
+Sigma-Squared MLE                              29598.3555
+Effective Degrees of Freedom                      94.8972
+Adjusted Critical Value of Pseudo-t Statistics     2.7689
+--------------------------------------------------------
+
+
+-- Golden Search Results ---
+Number of Neighbors      AICc
+30                  1701.3550
+124                 1732.6419
+66                  1719.8322
+88                  1724.8946
+52                  1711.3392
+44                  1706.5507
+38                  1704.7208
+35                  1703.8480
+33                  1703.2367
+32                  1703.1058
+31                  1702.7759
+----------------------------
+
+WARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.
+
+----- Analysis Details ----
+Number of Features       124
+Dependent Variable    TARGET
+Explanatory Variables     X1
+                          X2
+Number of Neighbors       31
+---------------------------
+
+------------------ Model Diagnostics -------------------
+R2                                                 0.7763
+AdjR2                                              0.7053
+AICc                                            1702.7759
+Sigma-Squared                                  43054.4275
+Sigma-Squared MLE                              32761.0436
+Effective Degrees of Freedom                      94.3543
+Adjusted Critical Value of Pseudo-t Statistics     2.7748
+--------------------------------------------------------
+
+
+-- Golden Search Results ---
+Number of Neighbors      AICc
+30                  1650.1207
+124                 1672.6682
+66                  1662.0767
+88                  1668.8547
+52                  1657.9002
+44                  1656.7037
+38                  1657.1109
+47                  1656.7390
+42                  1657.5918
+45                  1656.6729
+46                  1656.5993
+----------------------------
+
+WARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.
+
+----- Analysis Details ----
+Number of Features       124
+Dependent Variable    TARGET
+Explanatory Variables     X1
+                          X2
+Number of Neighbors       46
+---------------------------
+
+------------------ Model Diagnostics -------------------
+R2                                                 0.7037
+AdjR2                                              0.6484
+AICc                                            1656.5993
+Sigma-Squared                                  32346.1341
+Sigma-Squared MLE                              27301.1171
+Effective Degrees of Freedom                     104.6598
+Adjusted Critical Value of Pseudo-t Statistics     2.6252
+--------------------------------------------------------
+
+
+-- Golden Search Results ---
+Number of Neighbors      AICc
+30                  1705.2382
+124                 1741.4705
+66                  1726.1558
+88                  1735.6927
+52                  1719.1275
+44                  1715.3425
+38                  1711.2810
+35                  1709.0195
+33                  1707.0651
+32                  1705.8144
+31                  1706.0026
+----------------------------
+
+WARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.
+
+----- Analysis Details ----
+Number of Features       124
+Dependent Variable    TARGET
+Explanatory Variables     X1
+                          X2
+Number of Neighbors       31
+---------------------------
+
+------------------ Model Diagnostics -------------------
+R2                                                 0.7720
+AdjR2                                              0.6972
+AICc                                            1706.0026
+Sigma-Squared                                  44220.7715
+Sigma-Squared MLE                              33377.8961
+Effective Degrees of Freedom                      93.5954
+Adjusted Critical Value of Pseudo-t Statistics     2.7791
+--------------------------------------------------------
+
+ERROR 110256: The Prediction Locations must be within the 30% extended boundary box of the Input Features.
+
+-- Golden Search Results ---
+Number of Neighbors      AICc
+30                  1705.2382
+124                 1741.4705
+66                  1726.1558
+88                  1735.6927
+52                  1719.1275
+44                  1715.3425
+38                  1711.2810
+35                  1709.0195
+33                  1707.0651
+32                  1705.8144
+31                  1706.0026
+----------------------------
+
+WARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.
+
+----- Analysis Details ----
+Number of Features       124
+Dependent Variable    TARGET
+Explanatory Variables     X1
+                          X2
+Number of Neighbors       31
+---------------------------
+
+------------------ Model Diagnostics -------------------
+R2                                                 0.7720
+AdjR2                                              0.6972
+AICc                                            1706.0026
+Sigma-Squared                                  44220.7715
+Sigma-Squared MLE                              33377.8961
+Effective Degrees of Freedom                      93.5954
+Adjusted Critical Value of Pseudo-t Statistics     2.7791
+--------------------------------------------------------
+
+done 155

@@ -1,0 +1,34 @@
+{
+ "arcgis": "3.8.1",
+ "features": [
+  "X1",
+  "X2",
+  "X3"
+ ],
+ "binary": false,
+ "neighbors": [
+  82,
+  109,
+  76,
+  102,
+  88
+ ],
+ "prediction_field": "PREDICTED",
+ "last_fields": [
+  "OBJECTID",
+  "Shape",
+  "SOURCE_ID",
+  "X1",
+  "X2",
+  "X3",
+  "PREDICTED",
+  "INTRCPT",
+  "C_X1",
+  "C_X2",
+  "C_X3",
+  "NUM_NEIGHS"
+ ],
+ "messages": [
+  "Start Time: Wednesday, December 2, 2026 5:57:54 PM\n\n-- Golden Search Results --\nNumber of Neighbors     AICc\n30                  711.9217\n131                 691.5404\n69                  687.8050\n92                  685.5335\n107                 686.7269\n83                  686.2050\n98                  686.5605\n89                  685.4198\n87                  685.6204\n90                  686.3042\n88                  685.4461\n---------------------------\n\nWARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.\n\n----- Analysis Details ----\nNumber of Features       131\nDependent Variable    TARGET\nExplanatory Variables     X1\n                          X2\n                          X3\nNumber of Neighbors       88\n---------------------------\n\n----------------- Model Diagnostics ------------------\nR2                                               0.6059\nAdjR2                                            0.5483\nAICc                                           685.4461\nSigma-Squared                                    9.8714\nSigma-Squared MLE                                8.6220\nEffective Degrees of Freedom                   114.4190\nAdjusted Critical Value of Pseudo-t Statistics   2.4539\n------------------------------------------------------\n\nSucceeded at Wednesday, December 2, 2026 5:57:57 PM (Elapsed Time: 2.95 seconds)"
+ ]
+}

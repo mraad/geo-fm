@@ -1,0 +1,53 @@
+{
+ "arcgis": "3.8.1",
+ "features": [
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5",
+  "X6",
+  "X7"
+ ],
+ "binary": false,
+ "neighbors": [
+  111,
+  64,
+  111,
+  72,
+  64
+ ],
+ "min_neighbors": [
+  60,
+  60,
+  60,
+  60,
+  60
+ ],
+ "prediction_field": "PREDICTED",
+ "last_fields": [
+  "OBJECTID",
+  "Shape",
+  "SOURCE_ID",
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5",
+  "X6",
+  "X7",
+  "PREDICTED",
+  "INTRCPT",
+  "C_X1",
+  "C_X2",
+  "C_X3",
+  "C_X4",
+  "C_X5",
+  "C_X6",
+  "C_X7",
+  "NUM_NEIGHS"
+ ],
+ "messages": [
+  "Start Time: Thursday, December 3, 2026 2:33:48 AM\n\n-- Golden Search Results ---\nNumber of Neighbors      AICc\n60                  7228.0908\n1000                8104.7239\n419                 7710.0364\n641                 7869.3433\n282                 7542.7765\n197                 7434.4769\n145                 7341.4596\n112                 7287.9836\n92                  7275.1621\n80                  7256.7778\n72                  7246.4207\n68                  7238.2976\n65                  7227.7017\n63                  7229.5507\n66                  7236.9103\n64                  7228.7246\n----------------------------\n\nWARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.\n\n----- Analysis Details ----\nNumber of Features      1165\nDependent Variable    TARGET\nExplanatory Variables     X1\n                          X2\n                          X3\n                          X4\n                          X5\n                          X6\n                          X7\nNumber of Neighbors       64\n---------------------------\n\n------------------ Model Diagnostics ------------------\nR2                                                0.9098\nAdjR2                                             0.8799\nAICc                                           7228.7246\nSigma-Squared                                    22.4722\nSigma-Squared MLE                                16.8916\nEffective Degrees of Freedom                    875.6891\nAdjusted Critical Value of Pseudo-t Statistics    3.1593\n-------------------------------------------------------\n\nSucceeded at Thursday, December 3, 2026 2:33:53 AM (Elapsed Time: 5.76 seconds)"
+ ]
+}

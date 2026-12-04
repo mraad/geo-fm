@@ -1,0 +1,3 @@
+Loading weights from local directory
+selected {'task': 'binary', 'lr': 0.001, 'step': 100, 'validation': 0.7190894754603505}
+synthetic_binary_s0 0.44953722768142934

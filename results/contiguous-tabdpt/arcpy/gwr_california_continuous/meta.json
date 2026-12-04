@@ -1,0 +1,51 @@
+{
+ "arcgis": "3.8.1",
+ "features": [
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5",
+  "X6"
+ ],
+ "binary": false,
+ "neighbors": [
+  78,
+  72,
+  75
+ ],
+ "min_neighbors": [
+  30,
+  30,
+  30
+ ],
+ "n_nearest_local_model": [
+  463,
+  0,
+  1399
+ ],
+ "prediction_field": "PREDICTED",
+ "last_fields": [
+  "OBJECTID",
+  "Shape",
+  "SOURCE_ID",
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5",
+  "X6",
+  "PREDICTED",
+  "INTRCPT",
+  "C_X1",
+  "C_X2",
+  "C_X3",
+  "C_X4",
+  "C_X5",
+  "C_X6",
+  "NUM_NEIGHS"
+ ],
+ "messages": [
+  "Start Time: Friday, December 4, 2026 10:46:09 AM\nWARNING 110251: 1284 locations with coincident features should be considered carefully when interpreting the results of this tool.\n\n--- Golden Search Results ----\nNumber of Neighbors        AICc\n30                  164990.5968\n1000                165396.2738\n401                 163701.6568\n629                 164473.6220\n259                 163073.8193\n172                 162551.0631\n117                 162147.2587\n84                  161984.7116\n63                  162092.9353\n97                  162030.6933\n76                  161965.8161\n71                  161992.2887\n79                  161967.1238\n74                  161973.8811\n77                  161965.8522\n75                  161975.6311\n------------------------------\n\nWARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.\nWARNING 110259: At least one local regression had very limited variation after applying the weights. Use caution when interpreting the results.\n\n----- Analysis Details ----\nNumber of Features      6667\nDependent Variable    TARGET\nExplanatory Variables     X1\n                          X2\n                          X3\n                          X4\n                          X5\n                          X6\nNumber of Neighbors       75\n---------------------------\n\n--------------------- Model Diagnostics ---------------------\nR2                                                      0.9092\nAdjR2                                                   0.8738\nAICc                                               161975.6311\nSigma-Squared                                  1653167580.4710\nSigma-Squared MLE                              1189469714.8583\nEffective Degrees of Freedom                         4796.9696\nAdjusted Critical Value of Pseudo-t Statistics          3.6747\n-------------------------------------------------------------\n\nSucceeded at Friday, December 4, 2026 10:46:35 AM (Elapsed Time: 25.74 seconds)"
+ ]
+}

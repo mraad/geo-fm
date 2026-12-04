@@ -1,0 +1,113 @@
+{
+ "arcgis": "3.8.1",
+ "messages": [
+  "Start Time: Wednesday, December 2, 2026 2:58:24 PM\n\n---------- Space Time Cube Characteristics -----------\nInput feature time extent          2020-01-01 00:00:00\n                                to 2021-08-01 00:00:00\n                                                      \nNumber of time steps                                20\nTime step interval                             1 month\nTime step alignment                              Start\n                                                      \nFirst time step temporal bias                    0.00%\nFirst time step interval                   on or after\n                                   2020-01-01 00:00:00\n                                             to before\n                                   2020-02-01 00:00:00\n                                                      \nLast time step temporal bias                     0.00%\nLast time step interval                    on or after\n                                   2021-08-01 00:00:00\n                                             to before\n                                   2021-09-01 00:00:00\n                                                      \nCoordinate System                WGS 1984 UTM Zone 33N\nCube extent across space       (coordinates in meters)\nMin X                                      500000.0000\nMin Y                                     5000000.0000\nMax X                                      511000.0000\nMax Y                                     5011000.0000\n\n\nLocations                                          144\n% of locations with estimated observations        0.00\n- Total number                                       0\nTotal observations                                2880\n% of all observations that were estimated         0.00\n- Total number                                       0\n\n\n------- Overall Data Trend - VALUE_NONE_ZEROS --------\nTrend direction                             Increasing\nTrend statistic                                 3.9258\nTrend p-value                                   0.0001\n\nSucceeded at Wednesday, December 2, 2026 2:58:25 PM (Elapsed Time: 0.51 seconds)",
+  "Start Time: Wednesday, December 2, 2026 2:58:25 PM\n\n----------- Input Space Time Cube Details -----------\nTime step interval                             1 month\n                                                      \nShape Type                                       Point\n                                                      \nFirst time step temporal bias                    0.00%\nFirst time step interval                   on or after\n                                   2020-01-01 00:00:00\n                                             to before\n                                   2020-02-01 00:00:00\n                                                      \nLast time step temporal bias                     0.00%\nLast time step interval                    on or after\n                                   2021-08-01 00:00:00\n                                             to before\n                                   2021-09-01 00:00:00\n                                                      \nNumber of time steps                                20\nNumber of locations analyzed                       144\nNumber of space time bins analyzed                2880\n-----------------------------------------------------\n\n\n---------------- Analysis Details ----------------\nNeighborhood distance                   1500 meters\nNeighborhood time step intervals                  1\n                                 (spanning 1 month)\n--------------------------------------------------\n\n\n--------- Summary of Results ---------\n                      HOT          COLD\nNew                     5             0\nConsecutive             9             1\nIntensifying            5             2\nPersistent              0             2\nDiminishing             0             0\nSporadic                8             1\nOscillating             0             0\nHistorical              1             0\n--------------------------------------\nAll locations with hot or cold spot trends: 34 of 144\n\n\nCategory Definitions\n----------------------------------------------------------------------\n\nLast time step is hot:\n- New: the most recent time step interval is hot for the first time\n- Consecutive: a single uninterrupted run of hot time step intervals, comprised of less than 90% of all intervals\n- Intensifying: at least 90% of the time step intervals are hot, and becoming hotter over time\n- Persistent: at least 90% of the time step intervals are hot, with no trend up or down\n- Diminishing: at least 90% of the time step intervals are hot, and becoming less hot over time\n- Sporadic: some of the time step intervals are hot\n- Oscillating: some of the time step intervals are hot, some are cold\n\nLast time step is not hot:\n- Historical: at least 90% of the time step intervals are hot, but the most recent time step interval is not\n----------------------------------------------------------------------\n\nLast time step is cold:\n- New: the most recent time step interval is cold for the first time\n- Consecutive: a single uninterrupted run of cold time step intervals, comprised of less than 90% of all\n- Intensifying: at least 90% of the time step intervals are cold, and becoming colder over time\n- Persistent: at least 90% of the time step intervals are cold, with no trend up or down\n- Diminishing: at least 90% of the time step intervals are cold, and becoming less cold over time intervals\n- Sporadic: some of the time step intervals are cold\n- Oscillating: some of the time step intervals are cold, some are hot\n\nLast time step is not cold:\n- Historical: at least 90% of the time step intervals are cold, but the most recent time step interval is not\n----------------------------------------------------------------------\n\nSucceeded at Wednesday, December 2, 2026 2:58:25 PM (Elapsed Time: 0.71 seconds)"
+ ],
+ "variables": {
+  "projection": [],
+  "time": [
+   "time"
+  ],
+  "x": [
+   "locations"
+  ],
+  "y": [
+   "locations"
+  ],
+  "lat": [
+   "locations"
+  ],
+  "lon": [
+   "locations"
+  ],
+  "time_step_ID": [
+   "time",
+   "locations"
+  ],
+  "location_ID": [
+   "time",
+   "locations"
+  ],
+  "LOC": [
+   "time",
+   "locations"
+  ],
+  "PREDICTION_BINARY_MASK": [
+   "time",
+   "locations"
+  ],
+  "VALUE_NONE_ZEROS": [
+   "time",
+   "locations"
+  ],
+  "VALUE_NONE_ZEROS_TREND_ZSCORE": [
+   "locations"
+  ],
+  "VALUE_NONE_ZEROS_TREND_PVALUE": [
+   "locations"
+  ],
+  "VALUE_NONE_ZEROS_TREND_BIN": [
+   "locations"
+  ],
+  "EMERGING_VALUE_NONE_ZEROS_HS_ZSCORE": [
+   "time",
+   "locations"
+  ],
+  "EMERGING_VALUE_NONE_ZEROS_HS_PVALUE": [
+   "time",
+   "locations"
+  ],
+  "EMERGING_VALUE_NONE_ZEROS_HS_BIN": [
+   "time",
+   "locations"
+  ],
+  "EMERGING_VALUE_NONE_ZEROS_TREND_ZSCORE": [
+   "locations"
+  ],
+  "EMERGING_VALUE_NONE_ZEROS_TREND_PVALUE": [
+   "locations"
+  ],
+  "EMERGING_VALUE_NONE_ZEROS_TREND_BIN": [
+   "locations"
+  ],
+  "EMERGING_VALUE_NONE_ZEROS_CATEGORY": [
+   "locations"
+  ]
+ },
+ "shapes": {
+  "time_step_ID": [
+   20,
+   144
+  ],
+  "location_ID": [
+   20,
+   144
+  ],
+  "LOC": [
+   20,
+   144
+  ],
+  "PREDICTION_BINARY_MASK": [
+   20,
+   144
+  ],
+  "VALUE_NONE_ZEROS": [
+   20,
+   144
+  ],
+  "EMERGING_VALUE_NONE_ZEROS_HS_ZSCORE": [
+   20,
+   144
+  ],
+  "EMERGING_VALUE_NONE_ZEROS_HS_PVALUE": [
+   20,
+   144
+  ],
+  "EMERGING_VALUE_NONE_ZEROS_HS_BIN": [
+   20,
+   144
+  ]
+ },
+ "location_id": null
+}

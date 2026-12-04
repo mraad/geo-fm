@@ -1,0 +1,50 @@
+{
+ "arcgis": "3.8.1",
+ "features": [
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5",
+  "X6"
+ ],
+ "binary": false,
+ "neighbors": [
+  148,
+  143,
+  144,
+  147,
+  144
+ ],
+ "min_neighbors": [
+  60,
+  60,
+  60,
+  60,
+  60
+ ],
+ "prediction_field": "PREDICTED",
+ "last_fields": [
+  "OBJECTID",
+  "Shape",
+  "SOURCE_ID",
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5",
+  "X6",
+  "PREDICTED",
+  "INTRCPT",
+  "C_X1",
+  "C_X2",
+  "C_X3",
+  "C_X4",
+  "C_X5",
+  "C_X6",
+  "NUM_NEIGHS"
+ ],
+ "messages": [
+  "Start Time: Thursday, December 3, 2026 2:39:59 AM\nWARNING 110251: 222 locations with coincident features should be considered carefully when interpreting the results of this tool.\n\n--- Golden Search Results ----\nNumber of Neighbors        AICc\n60                  -19735.2886\n1000                -19359.8908\n419                 -20330.2841\n641                 -19899.9061\n282                 -20608.4994\n197                 -20782.7790\n145                 -20846.5320\n112                 -20757.0750\n165                 -20837.4085\n132                 -20829.8170\n152                 -20845.1479\n140                 -20841.9195\n148                 -20845.3525\n143                 -20844.3062\n146                 -20846.4719\n144                 -20845.3974\n------------------------------\n\nWARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.\n\n----- Analysis Details ----\nNumber of Features      9242\nDependent Variable    TARGET\nExplanatory Variables     X1\n                          X2\n                          X3\n                          X4\n                          X5\n                          X6\nNumber of Neighbors      144\n---------------------------\n\n------------------- Model Diagnostics -------------------\nR2                                                  0.9111\nAdjR2                                               0.8940\nAICc                                           -20845.3974\nSigma-Squared                                       0.0055\nSigma-Squared MLE                                   0.0046\nEffective Degrees of Freedom                     7747.3746\nAdjusted Critical Value of Pseudo-t Statistics      3.6092\n---------------------------------------------------------\n\nSucceeded at Thursday, December 3, 2026 2:40:19 AM (Elapsed Time: 20.75 seconds)"
+ ]
+}

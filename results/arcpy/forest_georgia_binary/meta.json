@@ -1,0 +1,29 @@
+{
+ "arcgis": "3.8.1",
+ "features": [
+  "X1",
+  "X2",
+  "X3",
+  "x",
+  "y"
+ ],
+ "binary": true,
+ "last_fields": [
+  "OBJECTID",
+  "Shape",
+  "SOURCE_ID",
+  "X1",
+  "X2",
+  "X3",
+  "X",
+  "Y",
+  "PREDICTED",
+  "PRED_PROB",
+  "PROB_01",
+  "PROB_02"
+ ],
+ "messages": [
+  "Start Time: Wednesday, December 2, 2026 3:14:10 PM\nRandom Seed: 94423\n\n-------------- Model Characteristics ---------------\nNumber of Trees                                  100\nLeaf Size                                          1\nTree Depth Range                               16-37\nMean Tree Depth                                   26\n% of Training Available per Tree                 100\nNumber of Randomly Sampled Variables               2\n% of Training Data Excluded for Validation         0\n\n------- Model Out of Bag Errors --------\nNumber of Trees           50          100\nMSE                   36.022       35.576\n                                         \n0                     38.456       36.876\n1                     33.925       34.581\n\n----------- Top Variable Importance -----------\nVariable              Importance               %\nX3                          2.44              21\nx                           2.38              21\nX2                          2.29              20\nX1                          2.13              19\ny                           2.12              19\n\n-- Training Data: Classification Diagnostics ---\nCategory   F1-Score    MCC   Sensitivity   Accuracy\n0              1.00   1.00          1.00       1.00\n1              1.00   1.00          1.00       1.00\nAll            1.00   1.00            NA       1.00\n*Predictions for the data used to train the model compared to the observed categories for those features\n\n\n\n------------------- Explanatory Variable Range Diagnostics ------------------\nVariable   Training             Prediction                   Share                \n           Minimum    Maximum   Minimum      Maximum   Training(a)   Prediction(c)\nX1         0.04       6.69      0.11         6.74             1.00           0.99+\nX2         0.00       79.64     0.26         63.46            1.00            0.79\nX3         2.50       100.00    5.10         100.00           1.00            0.97\nx          665.93     1023.41   635.96       1059.71          1.00           1.19+\ny          3401.15    3872.64   3422.00      3862.32          1.00            0.93\n(a) % of overlap between the ranges of the training data and the input explanatory variable\n(c) % of overlap between the ranges of the training data and the prediction data\n*  Data ranges do not coincide. Training or validation is occurring with incomplete data.\n+  Ranges of the training data and prediction data do not coincide and the tool is attempting to extrapolate.\n\nSucceeded at Wednesday, December 2, 2026 3:14:12 PM (Elapsed Time: 1.75 seconds)",
+  "Start Time: Wednesday, December 2, 2026 3:14:12 PM\nRandom Seed: 94423\n\n-------------- Model Characteristics ---------------\nNumber of Trees                                  100\nLeaf Size                                          1\nTree Depth Range                                 2-6\nMean Tree Depth                                    3\n% of Training Available per Tree                 100\nNumber of Randomly Sampled Variables               2\n% of Training Data Excluded for Validation         0\nL2 Regularization (Lambda)                      1.00\nMinimum Loss Reduction for Splits (Gamma)       0.00\nLearning Rate (Eta)                             0.30\nMaximum Number of Bins for Searching Splits        0\n\n-------------------------------------- Top Variable Importance --------------------------------------\nVariable              Importance (Gain)               %              Importance (Weight)               %\nX1                               145.81              29                           309.90              24\nX3                               111.75              22                           236.63              18\ny                                 92.08              18                           299.30              23\nx                                 82.36              16                           243.74              19\nX2                                77.95              15                           222.80              17\n\n-- Training Data: Classification Diagnostics ---\nCategory   F1-Score    MCC   Sensitivity   Accuracy\n0              1.00   1.00          1.00       1.00\n1              1.00   1.00          1.00       1.00\nAll            1.00   1.00            NA       1.00\n*Predictions for the data used to train the model compared to the observed categories for those features\n\n\n\n------------------- Explanatory Variable Range Diagnostics ------------------\nVariable   Training             Prediction                   Share                \n           Minimum    Maximum   Minimum      Maximum   Training(a)   Prediction(c)\nX1         0.04       6.69      0.11         6.74             1.00           0.99+\nX2         0.00       79.64     0.26         63.46            1.00            0.79\nX3         2.50       100.00    5.10         100.00           1.00            0.97\nx          665.93     1023.41   635.96       1059.71          1.00           1.19+\ny          3401.15    3872.64   3422.00      3862.32          1.00            0.93\n(a) % of overlap between the ranges of the training data and the input explanatory variable\n(c) % of overlap between the ranges of the training data and the prediction data\n*  Data ranges do not coincide. Training or validation is occurring with incomplete data.\n+  Ranges of the training data and prediction data do not coincide and the tool is attempting to extrapolate.\n\nSucceeded at Wednesday, December 2, 2026 3:14:14 PM (Elapsed Time: 1.79 seconds)"
+ ]
+}

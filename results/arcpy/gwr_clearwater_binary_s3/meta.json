@@ -1,0 +1,44 @@
+{
+ "arcgis": "3.8.1",
+ "features": [
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5",
+  "X6"
+ ],
+ "binary": true,
+ "neighbors": [
+  194,
+  182,
+  111,
+  193,
+  126
+ ],
+ "prediction_field": "PROB_1",
+ "last_fields": [
+  "OBJECTID",
+  "Shape",
+  "SOURCE_ID",
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5",
+  "X6",
+  "PROB_1",
+  "PREDICTED",
+  "INTRCPT",
+  "C_X1",
+  "C_X2",
+  "C_X3",
+  "C_X4",
+  "C_X5",
+  "C_X6",
+  "NUM_NEIGHS"
+ ],
+ "messages": [
+  "Start Time: Wednesday, December 2, 2026 8:23:22 PM\n\n-- Golden Search Results --\nNumber of Neighbors     AICc\n30                  298.6625\n192                 223.4653\n92                  224.8718\n130                 222.5287\n154                 223.6282\n116                 222.6222\n139                 222.9711\n125                 222.3168\n121                 222.5178\n127                 222.2213\n128                 222.4267\n126                 222.3106\n---------------------------\n\nWARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.\n\n----- Analysis Details ----\nNumber of Features       192\nDependent Variable    TARGET\nExplanatory Variables     X1\n                          X2\n                          X3\n                          X4\n                          X5\n                          X6\nNumber of Neighbors      126\n---------------------------\n\n--------------------- Model Diagnostics ---------------------\nDeviance explained by the global model (non-spatial)    0.2132\nDeviance explained by the local model                   0.3686\nDeviance explained by the local model vs global model   0.1975\nAICc                                                  222.3106\nSigma-Squared                                           2.0083\nSigma-Squared MLE                                       1.7293\nEffective Degrees of Freedom                          165.3221\nAdjusted Critical Value of Pseudo-t Statistics          2.4673\n-------------------------------------------------------------\n\nSucceeded at Wednesday, December 2, 2026 8:23:26 PM (Elapsed Time: 3.64 seconds)"
+ ]
+}

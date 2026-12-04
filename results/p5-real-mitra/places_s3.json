@@ -1,0 +1,22 @@
+{
+ "dataset": "places",
+ "task": "continuous",
+ "seed": 3,
+ "n": 2921,
+ "p": 5,
+ "oos": {
+  "tabfm_global_xy": {
+   "rmse": 2.78870588458934,
+   "r2": 0.6543178600583915
+  }
+ },
+ "k_gwr": [],
+ "gwr_min_neighbors": [],
+ "fold_seconds": {
+  "0": 6.3,
+  "1": 6.1,
+  "2": 7.2,
+  "3": 8.7,
+  "4": 7.8
+ }
+}

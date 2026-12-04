@@ -1,0 +1,69 @@
+{
+ "arcgis": "3.8.1",
+ "features": [
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5",
+  "X6",
+  "X7",
+  "X8",
+  "X9",
+  "X10"
+ ],
+ "binary": false,
+ "neighbors": [
+  295,
+  316,
+  302,
+  326,
+  313
+ ],
+ "min_neighbors": [
+  30,
+  30,
+  30,
+  30,
+  30
+ ],
+ "n_nearest_local_model": [
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "prediction_field": "PREDICTED",
+ "last_fields": [
+  "OBJECTID",
+  "Shape",
+  "SOURCE_ID",
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5",
+  "X6",
+  "X7",
+  "X8",
+  "X9",
+  "X10",
+  "PREDICTED",
+  "INTRCPT",
+  "C_X1",
+  "C_X2",
+  "C_X3",
+  "C_X4",
+  "C_X5",
+  "C_X6",
+  "C_X7",
+  "C_X8",
+  "C_X9",
+  "C_X10",
+  "NUM_NEIGHS"
+ ],
+ "messages": [
+  "Start Time: Thursday, December 3, 2026 8:22:31 AM\n\n--- Golden Search Results ---\nNumber of Neighbors       AICc\n30                  16553.8293\n1000                10988.2554\n401                 10837.8724\n629                 10890.1251\n259                 10843.8320\n488                 10854.1299\n346                 10833.1122\n313                 10833.1503\n-----------------------------\n\nWARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.\n\n----- Analysis Details ----\nNumber of Features      2472\nDependent Variable    TARGET\nExplanatory Variables     X1\n                          X2\n                          X3\n                          X4\n                          X5\n                          X6\n                          X7\n                          X8\n                          X9\n                         X10\nNumber of Neighbors      313\n---------------------------\n\n------------------ Model Diagnostics -------------------\nR2                                                 0.8166\nAdjR2                                              0.7947\nAICc                                           10833.1503\nSigma-Squared                                      4.4020\nSigma-Squared MLE                                  3.9323\nEffective Degrees of Freedom                    2208.2099\nAdjusted Critical Value of Pseudo-t Statistics     2.9944\n--------------------------------------------------------\n\nWARNING 110249: Input variables number is 11, will only use the first 10 to create the scatter plot matrix.\nSucceeded at Thursday, December 3, 2026 8:22:48 AM (Elapsed Time: 16.55 seconds)"
+ ]
+}

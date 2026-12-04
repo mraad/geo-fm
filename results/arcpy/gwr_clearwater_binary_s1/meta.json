@@ -1,0 +1,44 @@
+{
+ "arcgis": "3.8.1",
+ "features": [
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5",
+  "X6"
+ ],
+ "binary": true,
+ "neighbors": [
+  185,
+  118,
+  172,
+  178,
+  124
+ ],
+ "prediction_field": "PROB_1",
+ "last_fields": [
+  "OBJECTID",
+  "Shape",
+  "SOURCE_ID",
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5",
+  "X6",
+  "PROB_1",
+  "PREDICTED",
+  "INTRCPT",
+  "C_X1",
+  "C_X2",
+  "C_X3",
+  "C_X4",
+  "C_X5",
+  "C_X6",
+  "NUM_NEIGHS"
+ ],
+ "messages": [
+  "Start Time: Wednesday, December 2, 2026 8:20:47 PM\n\n-- Golden Search Results --\nNumber of Neighbors     AICc\n30                  331.5882\n209                 245.0020\n98                  250.2744\n141                 243.8032\n167                 244.6381\n124                 244.5476\n---------------------------\n\nWARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.\n\n----- Analysis Details ----\nNumber of Features       209\nDependent Variable    TARGET\nExplanatory Variables     X1\n                          X2\n                          X3\n                          X4\n                          X5\n                          X6\nNumber of Neighbors      124\n---------------------------\n\n--------------------- Model Diagnostics ---------------------\nDeviance explained by the global model (non-spatial)    0.1819\nDeviance explained by the local model                   0.3564\nDeviance explained by the local model vs global model   0.2133\nAICc                                                  244.5476\nSigma-Squared                                           1.6259\nSigma-Squared MLE                                       1.3719\nEffective Degrees of Freedom                          176.3432\nAdjusted Critical Value of Pseudo-t Statistics          2.5086\n-------------------------------------------------------------\n\nSucceeded at Wednesday, December 2, 2026 8:20:50 PM (Elapsed Time: 3.43 seconds)"
+ ]
+}

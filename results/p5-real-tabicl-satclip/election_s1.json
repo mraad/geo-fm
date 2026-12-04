@@ -1,0 +1,24 @@
+{
+ "dataset": "election",
+ "task": "binary",
+ "seed": 1,
+ "n": 2921,
+ "p": 7,
+ "oos": {
+  "tabfm_satclip_xy": {
+   "log_loss": 0.24910076527723665,
+   "accuracy": 0.8952413557001027,
+   "macro_f1": 0.7721361575595161,
+   "brier": 0.07600656975368292
+  }
+ },
+ "k_gwr": [],
+ "gwr_min_neighbors": [],
+ "fold_seconds": {
+  "0": 0.6,
+  "1": 0.6,
+  "2": 0.6,
+  "3": 0.6,
+  "4": 0.6
+ }
+}

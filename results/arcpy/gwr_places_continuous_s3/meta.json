@@ -1,0 +1,40 @@
+{
+ "arcgis": "3.8.1",
+ "features": [
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5"
+ ],
+ "binary": false,
+ "neighbors": [
+  180,
+  132,
+  152,
+  184,
+  150
+ ],
+ "prediction_field": "PREDICTED",
+ "last_fields": [
+  "OBJECTID",
+  "Shape",
+  "SOURCE_ID",
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5",
+  "PREDICTED",
+  "INTRCPT",
+  "C_X1",
+  "C_X2",
+  "C_X3",
+  "C_X4",
+  "C_X5",
+  "NUM_NEIGHS"
+ ],
+ "messages": [
+  "Start Time: Wednesday, December 2, 2026 8:35:29 PM\n\n--- Golden Search Results ---\nNumber of Neighbors       AICc\n30                  12071.0880\n1000                11260.0568\n401                 10923.8985\n629                 11050.2823\n259                 10860.6809\n172                 10819.8858\n117                 10829.8870\n205                 10832.8048\n151                 10816.1510\n138                 10818.6748\n159                 10817.2168\n146                 10816.2788\n154                 10816.6280\n149                 10816.2620\n152                 10816.7132\n150                 10816.3108\n-----------------------------\n\nWARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.\n\n----- Analysis Details ----\nNumber of Features      2472\nDependent Variable    TARGET\nExplanatory Variables     X1\n                          X2\n                          X3\n                          X4\n                          X5\nNumber of Neighbors      150\n---------------------------\n\n------------------ Model Diagnostics -------------------\nR2                                                 0.8231\nAdjR2                                              0.7981\nAICc                                           10816.3108\nSigma-Squared                                      4.3294\nSigma-Squared MLE                                  3.7937\nEffective Degrees of Freedom                    2166.1156\nAdjusted Critical Value of Pseudo-t Statistics     3.2162\n--------------------------------------------------------\n\nSucceeded at Wednesday, December 2, 2026 8:35:37 PM (Elapsed Time: 7.43 seconds)"
+ ]
+}

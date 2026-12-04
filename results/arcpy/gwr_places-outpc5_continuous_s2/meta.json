@@ -1,0 +1,69 @@
+{
+ "arcgis": "3.8.1",
+ "features": [
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5",
+  "X6",
+  "X7",
+  "X8",
+  "X9",
+  "X10"
+ ],
+ "binary": false,
+ "neighbors": [
+  305,
+  272,
+  258,
+  367,
+  311
+ ],
+ "min_neighbors": [
+  30,
+  30,
+  30,
+  30,
+  30
+ ],
+ "n_nearest_local_model": [
+  1,
+  0,
+  0,
+  0,
+  0
+ ],
+ "prediction_field": "PREDICTED",
+ "last_fields": [
+  "OBJECTID",
+  "Shape",
+  "SOURCE_ID",
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5",
+  "X6",
+  "X7",
+  "X8",
+  "X9",
+  "X10",
+  "PREDICTED",
+  "INTRCPT",
+  "C_X1",
+  "C_X2",
+  "C_X3",
+  "C_X4",
+  "C_X5",
+  "C_X6",
+  "C_X7",
+  "C_X8",
+  "C_X9",
+  "C_X10",
+  "NUM_NEIGHS"
+ ],
+ "messages": [
+  "Start Time: Thursday, December 3, 2026 8:18:52 AM\n\n--- Golden Search Results ---\nNumber of Neighbors       AICc\n30                  15802.5971\n1000                10658.0167\n401                 10495.3574\n629                 10548.9970\n259                 10495.1270\n172                 10532.1712\n313                 10489.1388\n346                 10491.1530\n292                 10489.6778\n326                 10489.3113\n305                 10489.1057\n300                 10489.4476\n308                 10489.0258\n310                 10488.9169\n311                 10488.9959\n-----------------------------\n\nWARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.\n\n----- Analysis Details ----\nNumber of Features      2347\nDependent Variable    TARGET\nExplanatory Variables     X1\n                          X2\n                          X3\n                          X4\n                          X5\n                          X6\n                          X7\n                          X8\n                          X9\n                         X10\nNumber of Neighbors      311\n---------------------------\n\n------------------ Model Diagnostics -------------------\nR2                                                 0.8204\nAdjR2                                              0.7989\nAICc                                           10488.9959\nSigma-Squared                                      4.7928\nSigma-Squared MLE                                  4.2821\nEffective Degrees of Freedom                    2096.8822\nAdjusted Critical Value of Pseudo-t Statistics     2.9811\n--------------------------------------------------------\n\nWARNING 110249: Input variables number is 11, will only use the first 10 to create the scatter plot matrix.\nSucceeded at Thursday, December 3, 2026 8:19:15 AM (Elapsed Time: 22.74 seconds)"
+ ]
+}

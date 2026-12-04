@@ -1,0 +1,108 @@
+{
+  "args": {
+    "out": "results/p5-mitra-georgia-s1",
+    "n": "25",
+    "seed": "1",
+    "n_estimators": "4",
+    "cv_points": "60",
+    "k_lo": "20",
+    "k_hi": "200",
+    "k_tol": "10",
+    "tasks": "continuous,binary",
+    "dataset": "georgia",
+    "global_coef_only": "False",
+    "no_local": "True",
+    "model": "mitra"
+  },
+  "device": "cuda",
+  "sources": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bench.py": "208e4af4e4fabc6a189cbac74fe6e7218f92a4fc3366ca6b80c1fb48f2e9a056",
+    "bench_ehsa.py": "1e9cf912e2cccf31c7205754017b81c5250fa732596f1b2ee6ba354a13e38654",
+    "bench_wells.py": "094e8bb5b1dc02c52954d138c4e148c1677df31c76658af44b924101ce9c4e36",
+    "data.py": "8a614f4a3b77265fc114bcdb28d907ee77b06259752164bb198346885ef82a63",
+    "ehsa.py": "795ce7657b3287de9dbfba24dd2a39e7062e5c5ad0bf91785b4e027c4b7a0d4f",
+    "forecast_ehsa.py": "4acac5aca14cf6ccc96b2a1943e0e76bd0bb2c6cb2a3ca9a7814fd9617a3e52e",
+    "gwfm.py": "96c4ae4f4c44f44e027abd16e00d38000cae3bbcf50b6040ee1335b39efb6f4c"
+  },
+  "continuous": {
+    "oos": {
+      "global_linear": {
+        "rmse": 4.142092305966019,
+        "r2": 0.46803605518579416
+      },
+      "gwr": {
+        "rmse": 3.5355187723317063,
+        "r2": 0.6124310759862726
+      },
+      "tabfm_global_xy": {
+        "rmse": 3.4199231698778014,
+        "r2": 0.6373602962468272
+      }
+    },
+    "k": {
+      "gwr": [
+        85,
+        88,
+        96,
+        87,
+        102
+      ],
+      "gw_tabfm": []
+    },
+    "k_full": {
+      "gwr": 115
+    },
+    "coef_corr_with_gwr": {
+      "global_gw_tabfm": {
+        "INTRCPT": 0.12850490357693353,
+        "C_X1": 0.5332440067183376,
+        "C_X2": 0.2441750411054485,
+        "C_X3": 0.2199871648743051
+      }
+    }
+  },
+  "binary": {
+    "oos": {
+      "global_linear": {
+        "log_loss": 0.5657877856148721,
+        "accuracy": 0.7044025157232704,
+        "macro_f1": 0.7013786213786214,
+        "brier": 0.1862809271426838
+      },
+      "gwr": {
+        "log_loss": 0.49175910048415616,
+        "accuracy": 0.7295597484276729,
+        "macro_f1": 0.7293884820898475,
+        "brier": 0.16296483484302524
+      },
+      "tabfm_global_xy": {
+        "log_loss": 0.5129144716259895,
+        "accuracy": 0.7295597484276729,
+        "macro_f1": 0.7293884820898475,
+        "brier": 0.17367020205023656
+      }
+    },
+    "k": {
+      "gwr": [
+        74,
+        111,
+        120,
+        87,
+        85
+      ],
+      "gw_tabfm": []
+    },
+    "k_full": {
+      "gwr": 117
+    },
+    "coef_corr_with_gwr": {
+      "global_gw_tabfm": {
+        "INTRCPT": 0.28105970540630504,
+        "C_X1": 0.34745456339459246,
+        "C_X2": 0.19882834647230424,
+        "C_X3": 0.47932208831221496
+      }
+    }
+  }
+}

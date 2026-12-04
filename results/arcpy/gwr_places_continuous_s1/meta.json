@@ -1,0 +1,40 @@
+{
+ "arcgis": "3.8.1",
+ "features": [
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5"
+ ],
+ "binary": false,
+ "neighbors": [
+  121,
+  162,
+  196,
+  131,
+  141
+ ],
+ "prediction_field": "PREDICTED",
+ "last_fields": [
+  "OBJECTID",
+  "Shape",
+  "SOURCE_ID",
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5",
+  "PREDICTED",
+  "INTRCPT",
+  "C_X1",
+  "C_X2",
+  "C_X3",
+  "C_X4",
+  "C_X5",
+  "NUM_NEIGHS"
+ ],
+ "messages": [
+  "Start Time: Wednesday, December 2, 2026 8:32:42 PM\n\n--- Golden Search Results ---\nNumber of Neighbors       AICc\n30                  13262.2510\n1000                12404.7455\n401                 12016.5551\n629                 12167.6162\n259                 11941.9928\n172                 11900.4145\n117                 11904.3964\n205                 11914.2649\n151                 11895.7043\n138                 11895.8296\n159                 11896.4958\n146                 11895.2796\n143                 11895.1467\n141                 11895.0854\n-----------------------------\n\n\n----- Analysis Details ----\nNumber of Features      2708\nDependent Variable    TARGET\nExplanatory Variables     X1\n                          X2\n                          X3\n                          X4\n                          X5\nNumber of Neighbors      141\n---------------------------\n\n------------------ Model Diagnostics -------------------\nR2                                                 0.8270\nAdjR2                                              0.8010\nAICc                                           11895.0854\nSigma-Squared                                      4.3827\nSigma-Squared MLE                                  3.8097\nEffective Degrees of Freedom                    2353.9263\nAdjusted Critical Value of Pseudo-t Statistics     3.2580\n--------------------------------------------------------\n\nSucceeded at Wednesday, December 2, 2026 8:32:49 PM (Elapsed Time: 7.37 seconds)"
+ ]
+}

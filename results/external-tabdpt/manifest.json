@@ -1,0 +1,93 @@
+{
+  "ecuador_binary": {
+    "source": "ecuador.rda",
+    "source_sha256": "adf3f56443c30a6944baa99055e83d9d91928cd980239476b5ac7b6f60a77073",
+    "case_sha256": "2050a81fb843c71b10f58ab9c6c7509bc3f091eed56a00a571bfaef6c742634c",
+    "epsg": 32717,
+    "source_rows": 751,
+    "rows": 751,
+    "features": [
+      "slope",
+      "hcurv",
+      "vcurv",
+      "log.carea"
+    ],
+    "target": "slide",
+    "folds": {
+      "0": 114,
+      "1": 213,
+      "2": 173,
+      "3": 164,
+      "4": 87
+    },
+    "positives": 500
+  },
+  "meuse_continuous": {
+    "source": "meuse.rda",
+    "source_sha256": "851505e553ccc0bb0f3c750fdc7ab8594bc2f45e095f98e66d51e74b9ceda80e",
+    "case_sha256": "8f8cecaadb07127d4f16d851ee5f044513681cccaf5d7d2287241b5eaaa26c4b",
+    "epsg": 28992,
+    "source_rows": 155,
+    "rows": 155,
+    "features": [
+      "elev",
+      "dist.m"
+    ],
+    "target": "zinc",
+    "folds": {
+      "0": 31,
+      "1": 31,
+      "2": 31,
+      "3": 31,
+      "4": 31
+    },
+    "positives": null
+  },
+  "california_continuous": {
+    "source": "cal_housing.tgz",
+    "source_sha256": "aaa5c9a6afe2225cc2aed2723682ae403280c4a3695a2ddda4ffb5d8215ea681",
+    "case_sha256": "8cb660d9e38e21a2f475cfabae7ad76004a7b1559cb3811ae51e3fb44ac169f0",
+    "epsg": 3310,
+    "source_rows": 20640,
+    "rows": 10000,
+    "features": [
+      "income",
+      "age",
+      "avg_rooms",
+      "avg_beds",
+      "pop",
+      "avg_pop"
+    ],
+    "target": "value",
+    "folds": {
+      "0": 1089,
+      "1": 2811,
+      "2": 3647,
+      "3": 2288,
+      "4": 165
+    },
+    "positives": null
+  },
+  "chicago_binary": {
+    "source": "chicago.csv",
+    "source_sha256": "b1b078cbb479150eee5bc3ca1663b455863b2369f4e4e3caf38b08e32b84e5ae",
+    "case_sha256": "af9fba350525a9beb874ea2c0ba958402c695b695f641ffb28327d4027eb1200",
+    "epsg": 32616,
+    "source_rows": 26632,
+    "rows": 9226,
+    "features": [
+      "restaurant",
+      "risk_level",
+      "month"
+    ],
+    "target": "fail",
+    "folds": {
+      "0": 2716,
+      "1": 776,
+      "2": 3171,
+      "3": 2125,
+      "4": 438
+    },
+    "positives": 2664
+  }
+}

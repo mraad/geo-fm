@@ -1,0 +1,2 @@
+selected {'task': 'continuous', 'lr': 0.001, 'step': 500, 'validation': 0.511467264033854}
+pm25_continuous_s0 already scored with selected checkpoint

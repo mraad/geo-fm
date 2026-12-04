@@ -1,0 +1,22 @@
+{
+ "dataset": "seattle",
+ "task": "continuous",
+ "seed": 2,
+ "n": 10000,
+ "p": 6,
+ "oos": {
+  "tabfm_global_xy": {
+   "rmse": 0.08717105730006768,
+   "r2": 0.8544592964993285
+  }
+ },
+ "k_gwr": [],
+ "gwr_min_neighbors": [],
+ "fold_seconds": {
+  "0": 18.2,
+  "1": 20.0,
+  "2": 20.7,
+  "3": 21.1,
+  "4": 23.8
+ }
+}

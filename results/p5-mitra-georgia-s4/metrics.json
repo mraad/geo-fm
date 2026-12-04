@@ -1,0 +1,111 @@
+{
+  "args": {
+    "out": "results/p5-mitra-georgia-s4",
+    "n": "25",
+    "seed": "4",
+    "n_estimators": "4",
+    "cv_points": "60",
+    "k_lo": "20",
+    "k_hi": "200",
+    "k_tol": "10",
+    "tasks": "continuous,binary",
+    "dataset": "georgia",
+    "global_coef_only": "False",
+    "no_local": "True",
+    "model": "mitra",
+    "write_arcpy_cases": "False"
+  },
+  "device": "cuda",
+  "sources": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bench.py": "1a64296a8fd093f66fc511802439691aa46aaf21d8197ebcd1fc6039fb4deaa0",
+    "bench_ehsa.py": "76725a8e563e34497943746cd1162a9d540ee776896d9c5f08ca91cadd0983e8",
+    "bench_real.py": "98c5d7d67e29551366ff1e32aa9bee1ea17138e234e2435c2fbf305b4799f803",
+    "bench_wells.py": "094e8bb5b1dc02c52954d138c4e148c1677df31c76658af44b924101ce9c4e36",
+    "compare.py": "df313c4c0dc4f15e86522e6656685dd474e13ef9993ce5f0f78000417d8bb485",
+    "data.py": "866712ac3a3144ccaae3683d90cc5d0cfd99de81755db0a47d7513dc52ab282a",
+    "ehsa.py": "795ce7657b3287de9dbfba24dd2a39e7062e5c5ad0bf91785b4e027c4b7a0d4f",
+    "forecast_ehsa.py": "4acac5aca14cf6ccc96b2a1943e0e76bd0bb2c6cb2a3ca9a7814fd9617a3e52e",
+    "gwfm.py": "96c4ae4f4c44f44e027abd16e00d38000cae3bbcf50b6040ee1335b39efb6f4c"
+  },
+  "continuous": {
+    "oos": {
+      "global_linear": {
+        "rmse": 4.098948329422525,
+        "r2": 0.47906019922321685
+      },
+      "gwr": {
+        "rmse": 3.4979788804657117,
+        "r2": 0.6206177409298517
+      },
+      "tabfm_global_xy": {
+        "rmse": 3.4016091818790812,
+        "r2": 0.6412338315690462
+      }
+    },
+    "k": {
+      "gwr": [
+        93,
+        89,
+        110,
+        93,
+        106
+      ],
+      "gw_tabfm": []
+    },
+    "k_full": {
+      "gwr": 115
+    },
+    "coef_corr_with_gwr": {
+      "global_gw_tabfm": {
+        "INTRCPT": 0.13223819841771112,
+        "C_X1": 0.5371676493519644,
+        "C_X2": 0.24462665784520737,
+        "C_X3": 0.2062784655231431
+      }
+    }
+  },
+  "binary": {
+    "oos": {
+      "global_linear": {
+        "log_loss": 0.5923481172469732,
+        "accuracy": 0.6540880503144654,
+        "macro_f1": 0.6521064566177348,
+        "brier": 0.1980957926462102
+      },
+      "gwr": {
+        "log_loss": 0.528450408940873,
+        "accuracy": 0.7169811320754716,
+        "macro_f1": 0.7169363452941409,
+        "brier": 0.1767595511893814
+      },
+      "tabfm_global_xy": {
+        "log_loss": 0.5211996174596978,
+        "accuracy": 0.7044025157232704,
+        "macro_f1": 0.7039809863339275,
+        "brier": 0.17715571818666745
+      }
+    },
+    "k": {
+      "gwr": [
+        110,
+        85,
+        100,
+        90,
+        97
+      ],
+      "gw_tabfm": []
+    },
+    "k_full": {
+      "gwr": 117
+    },
+    "coef_corr_with_gwr": {
+      "global_gw_tabfm": {
+        "INTRCPT": 0.23928063814019523,
+        "C_X1": 0.3171946432308948,
+        "C_X2": 0.19644908395716332,
+        "C_X3": 0.44474063422253324
+      }
+    }
+  }
+}

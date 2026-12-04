@@ -1,0 +1,23 @@
+{
+ "dataset": "tokyo",
+ "task": "count",
+ "seed": 3,
+ "n": 262,
+ "p": 5,
+ "oos": {
+  "tabfm_global_xy": {
+   "rmse": 25.90186725840236,
+   "r2": 0.9856278663368626,
+   "poisson_deviance": 2.3660220389349087
+  }
+ },
+ "k_gwr": [],
+ "gwr_min_neighbors": [],
+ "fold_seconds": {
+  "0": 5.6,
+  "1": 4.4,
+  "2": 4.4,
+  "3": 5.3,
+  "4": 4.5
+ }
+}

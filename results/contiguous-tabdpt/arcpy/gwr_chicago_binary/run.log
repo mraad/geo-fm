@@ -1,0 +1,192 @@
+ERROR 110222: Unable to estimate at least one local model due to multicollinearity (data redundancy).
+ERROR 110222: Unable to estimate at least one local model due to multicollinearity (data redundancy).
+
+-- Golden Search Results ---
+Number of Neighbors      AICc
+120                 7340.1730
+1000                7003.4425
+456                 7028.7610
+664                 7006.4391
+792                 7001.3701
+872                 7001.2489
+921                 7001.6633
+841                 7001.0889
+823                 7000.9953
+----------------------------
+
+
+----- Analysis Details ----
+Number of Features      6150
+Dependent Variable    TARGET
+Explanatory Variables     X1
+                          X2
+                          X3
+Number of Neighbors      823
+---------------------------
+
+--------------------- Model Diagnostics ----------------------
+Deviance explained by the global model (non-spatial)     0.0049
+Deviance explained by the local model                    0.0398
+Deviance explained by the local model vs global model    0.0350
+AICc                                                  7000.9953
+Sigma-Squared                                            2.0399
+Sigma-Squared MLE                                        2.0022
+Effective Degrees of Freedom                          6036.3041
+Adjusted Critical Value of Pseudo-t Statistics           3.0374
+--------------------------------------------------------------
+
+ERROR 110256: The Prediction Locations must be within the 30% extended boundary box of the Input Features.
+ERROR 110222: Unable to estimate at least one local model due to multicollinearity (data redundancy).
+ERROR 110222: Unable to estimate at least one local model due to multicollinearity (data redundancy).
+
+-- Golden Search Results ---
+Number of Neighbors      AICc
+120                 7340.1730
+1000                7003.4425
+456                 7028.7610
+664                 7006.4391
+792                 7001.3701
+872                 7001.2489
+921                 7001.6633
+841                 7001.0889
+823                 7000.9953
+----------------------------
+
+
+----- Analysis Details ----
+Number of Features      6150
+Dependent Variable    TARGET
+Explanatory Variables     X1
+                          X2
+                          X3
+Number of Neighbors      823
+---------------------------
+
+--------------------- Model Diagnostics ----------------------
+Deviance explained by the global model (non-spatial)     0.0049
+Deviance explained by the local model                    0.0398
+Deviance explained by the local model vs global model    0.0350
+AICc                                                  7000.9953
+Sigma-Squared                                            2.0399
+Sigma-Squared MLE                                        2.0022
+Effective Degrees of Freedom                          6036.3041
+Adjusted Critical Value of Pseudo-t Statistics           3.0374
+--------------------------------------------------------------
+
+ERROR 110222: Unable to estimate at least one local model due to multicollinearity (data redundancy).
+ERROR 110222: Unable to estimate at least one local model due to multicollinearity (data redundancy).
+
+-- Golden Search Results ---
+Number of Neighbors      AICc
+120                 7486.0454
+1000                7222.5436
+456                 7213.9612
+664                 7206.6770
+792                 7211.0151
+585                 7206.5040
+535                 7207.8066
+615                 7206.2143
+634                 7206.1683
+----------------------------
+
+
+----- Analysis Details ----
+Number of Features      6151
+Dependent Variable    TARGET
+Explanatory Variables     X1
+                          X2
+                          X3
+Number of Neighbors      634
+---------------------------
+
+--------------------- Model Diagnostics ----------------------
+Deviance explained by the global model (non-spatial)     0.0023
+Deviance explained by the local model                    0.0588
+Deviance explained by the local model vs global model    0.0566
+AICc                                                  7206.1683
+Sigma-Squared                                            1.8852
+Sigma-Squared MLE                                        1.8425
+Effective Degrees of Freedom                          6011.7339
+Adjusted Critical Value of Pseudo-t Statistics           3.1011
+--------------------------------------------------------------
+
+ERROR 110222: Unable to estimate at least one local model due to multicollinearity (data redundancy).
+ERROR 110222: Unable to estimate at least one local model due to multicollinearity (data redundancy).
+
+-- Golden Search Results ---
+Number of Neighbors      AICc
+120                 7649.5195
+1000                7390.4716
+456                 7392.5765
+664                 7380.6659
+792                 7382.6552
+585                 7383.1947
+713                 7380.9436
+634                 7381.2963
+683                 7380.5840
+694                 7380.6532
+----------------------------
+
+WARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.
+
+----- Analysis Details ----
+Number of Features      6151
+Dependent Variable    TARGET
+Explanatory Variables     X1
+                          X2
+                          X3
+Number of Neighbors      694
+---------------------------
+
+--------------------- Model Diagnostics ----------------------
+Deviance explained by the global model (non-spatial)     0.0007
+Deviance explained by the local model                    0.0554
+Deviance explained by the local model vs global model    0.0547
+AICc                                                  7380.6532
+Sigma-Squared                                            1.6543
+Sigma-Squared MLE                                        1.6185
+Effective Degrees of Freedom                          6018.0039
+Adjusted Critical Value of Pseudo-t Statistics           3.0846
+--------------------------------------------------------------
+
+ERROR 110256: The Prediction Locations must be within the 30% extended boundary box of the Input Features.
+ERROR 110222: Unable to estimate at least one local model due to multicollinearity (data redundancy).
+ERROR 110222: Unable to estimate at least one local model due to multicollinearity (data redundancy).
+
+-- Golden Search Results ---
+Number of Neighbors      AICc
+120                 7649.5195
+1000                7390.4716
+456                 7392.5765
+664                 7380.6659
+792                 7382.6552
+585                 7383.1947
+713                 7380.9436
+634                 7381.2963
+683                 7380.5840
+694                 7380.6532
+----------------------------
+
+WARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.
+
+----- Analysis Details ----
+Number of Features      6151
+Dependent Variable    TARGET
+Explanatory Variables     X1
+                          X2
+                          X3
+Number of Neighbors      694
+---------------------------
+
+--------------------- Model Diagnostics ----------------------
+Deviance explained by the global model (non-spatial)     0.0007
+Deviance explained by the local model                    0.0554
+Deviance explained by the local model vs global model    0.0547
+AICc                                                  7380.6532
+Sigma-Squared                                            1.6543
+Sigma-Squared MLE                                        1.6185
+Effective Degrees of Freedom                          6018.0039
+Adjusted Critical Value of Pseudo-t Statistics           3.0846
+--------------------------------------------------------------
+
+done 9226

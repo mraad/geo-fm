@@ -1,0 +1,210 @@
+WARNING 110251: 22 locations with coincident features should be considered carefully when interpreting the results of this tool.
+
+-- Golden Search Results --
+Number of Neighbors     AICc
+30                  827.9549
+637                 776.8242
+262                 773.7013
+405                 776.5413
+173                 764.8424
+119                 756.7300
+85                  755.2301
+64                  759.1714
+98                  754.8631
+106                 755.2781
+93                  754.6716
+90                  754.9978
+95                  754.5190
+96                  754.5342
+---------------------------
+
+WARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.
+
+----- Analysis Details ----
+Number of Features       637
+Dependent Variable    TARGET
+Explanatory Variables     X1
+                          X2
+                          X3
+                          X4
+Number of Neighbors       96
+---------------------------
+
+--------------------- Model Diagnostics ---------------------
+Deviance explained by the global model (non-spatial)    0.0229
+Deviance explained by the local model                   0.2671
+Deviance explained by the local model vs global model   0.2500
+AICc                                                  754.5342
+Sigma-Squared                                           2.4178
+Sigma-Squared MLE                                       2.1079
+Effective Degrees of Freedom                          555.3591
+Adjusted Critical Value of Pseudo-t Statistics          2.9625
+-------------------------------------------------------------
+
+WARNING 110251: 14 locations with coincident features should be considered carefully when interpreting the results of this tool.
+
+-- Golden Search Results ---
+Number of Neighbors      AICc
+30                   743.0214
+538                 1035.7575
+224                  685.1594
+344                  689.0507
+150                  665.9707
+104                  660.0699
+76                   659.7855
+58                   665.3469
+87                   657.6203
+93                   659.0843
+82                   658.5865
+89                   658.0846
+85                   658.0563
+----------------------------
+
+WARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.
+
+----- Analysis Details ----
+Number of Features       538
+Dependent Variable    TARGET
+Explanatory Variables     X1
+                          X2
+                          X3
+                          X4
+Number of Neighbors       85
+---------------------------
+
+------------------------ Model Diagnostics ------------------------
+Deviance explained by the global model (non-spatial)          0.0276
+Deviance explained by the local model                         0.3148
+Deviance explained by the local model vs global model         0.2954
+AICc                                                        658.0563
+Sigma-Squared                                                 0.0841
+Sigma-Squared MLE                                         39856.7779
+Effective Degrees of Freedom                          254893497.2699
+Adjusted Critical Value of Pseudo-t Statistics                2.9424
+-------------------------------------------------------------------
+
+WARNING 110251: 21 locations with coincident features should be considered carefully when interpreting the results of this tool.
+
+-- Golden Search Results ---
+Number of Neighbors      AICc
+30                   753.7461
+578                 1460.5729
+239                  694.6131
+369                  704.9775
+159                  692.2627
+110                  684.9726
+79                   686.7967
+129                  688.7876
+98                   684.6061
+91                   685.1572
+103                  684.2217
+105                  684.2763
+----------------------------
+
+WARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.
+
+----- Analysis Details ----
+Number of Features       578
+Dependent Variable    TARGET
+Explanatory Variables     X1
+                          X2
+                          X3
+                          X4
+Number of Neighbors      105
+---------------------------
+
+--------------------- Model Diagnostics ---------------------
+Deviance explained by the global model (non-spatial)  -17.5128
+Deviance explained by the local model                   0.2657
+Deviance explained by the local model vs global model   0.9603
+AICc                                                  684.2763
+Sigma-Squared                                           2.2772
+Sigma-Squared MLE                                       2.0117
+Effective Degrees of Freedom                          510.6030
+Adjusted Critical Value of Pseudo-t Statistics          2.9022
+-------------------------------------------------------------
+
+WARNING 110251: 20 locations with coincident features should be considered carefully when interpreting the results of this tool.
+
+-- Golden Search Results --
+Number of Neighbors     AICc
+30                  737.0962
+587                 707.3294
+243                 705.9141
+374                 704.9850
+456                 705.6989
+324                 704.7725
+293                 703.7203
+274                 705.4820
+305                 704.0957
+286                 705.6486
+298                 702.6800
+300                 703.8358
+296                 703.8601
+---------------------------
+
+WARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.
+
+----- Analysis Details ----
+Number of Features       587
+Dependent Variable    TARGET
+Explanatory Variables     X1
+                          X2
+                          X3
+                          X4
+Number of Neighbors      296
+---------------------------
+
+----------------------- Model Diagnostics -----------------------
+Deviance explained by the global model (non-spatial)        0.0424
+Deviance explained by the local model                       0.1074
+Deviance explained by the local model vs global model       0.0679
+AICc                                                      703.8601
+Sigma-Squared                                               0.3747
+Sigma-Squared MLE                                        4740.2247
+Effective Degrees of Freedom                          7425526.7110
+Adjusted Critical Value of Pseudo-t Statistics              2.5365
+-----------------------------------------------------------------
+
+WARNING 110251: 23 locations with coincident features should be considered carefully when interpreting the results of this tool.
+
+-- Golden Search Results --
+Number of Neighbors     AICc
+30                  888.0924
+664                 838.3138
+272                 832.0453
+422                 835.7185
+180                 820.3027
+122                 809.7681
+87                  795.2028
+65                  801.6131
+101                 800.5919
+79                  796.2353
+92                  796.3948
+84                  796.4097
+---------------------------
+
+WARNING 110306: The final model didn't have the lowest AICc encountered in the Golden Search Results.
+
+----- Analysis Details ----
+Number of Features       664
+Dependent Variable    TARGET
+Explanatory Variables     X1
+                          X2
+                          X3
+                          X4
+Number of Neighbors       84
+---------------------------
+
+--------------------- Model Diagnostics ---------------------
+Deviance explained by the global model (non-spatial)    0.0331
+Deviance explained by the local model                   0.3293
+Deviance explained by the local model vs global model   0.3063
+AICc                                                  796.4097
+Sigma-Squared                                           2.9830
+Sigma-Squared MLE                                       2.5699
+Effective Degrees of Freedom                          572.0395
+Adjusted Critical Value of Pseudo-t Statistics          3.0188
+-------------------------------------------------------------
+
+done 751
